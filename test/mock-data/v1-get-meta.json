@@ -1,0 +1,42 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "imdb_id": "tt1190634",
+    "cast": ["Karl Urban", "Jack Quaid", "Antony Starr"],
+    "description": "A group of vigilantes set out to take down corrupt superheroes who abuse their superpowers.",
+    "genre": ["Action", "Comedy", "Crime"],
+    "imdbRating": "8.6",
+    "name": "The Boys",
+    "released": "2019-07-26T00:00:00.000Z",
+    "runtime": "64 min",
+    "slug": "series/the-boys-1190634",
+    "type": "series",
+    "writer": ["Eric Kripke"],
+    "year": "2019–2026",
+    "popularities": {
+      "moviedb": 604.9178,
+      "stremio": 20.1639266666667,
+      "stremio_lib": 0,
+      "trakt": 19458
+    },
+    "director": [],
+    "status": "Continuing",
+    "poster": "https://images.metahub.space/poster/small/tt1190634/img",
+    "background": "https://images.metahub.space/background/medium/tt1190634/img",
+    "logo": "https://images.metahub.space/logo/medium/tt1190634/img",
+    "awards": "Won 4 Primetime Emmys. 26 wins & 97 nominations total",
+    "trailers": [
+      {
+        "source": "tcrNsIaQkb4",
+        "type": "Trailer"
+      },
+      {
+        "source": "CD46c08MsHg",
+        "type": "Trailer"
+      }
+    ],
+    "popularity": 20.1639266666667,
+    "id": "tt1190634"
+  }
+}

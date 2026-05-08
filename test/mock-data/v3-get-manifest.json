@@ -1,0 +1,29 @@
+{
+  "id": "com.linvo.cinemeta",
+  "version": "3.0.14",
+  "description": "The official addon for movie and series catalogs",
+  "name": "Cinemeta",
+  "resources": ["catalog", "meta"],
+  "types": ["movie", "series"],
+  "idPrefixes": ["tt"],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "top",
+      "name": "Popular",
+      "genres": ["Action"],
+      "extra": [
+        {
+          "name": "genre",
+          "options": ["Action"]
+        },
+        {
+          "name": "search"
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    }
+  ]
+}

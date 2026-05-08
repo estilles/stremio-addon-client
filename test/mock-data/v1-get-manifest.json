@@ -1,0 +1,39 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "methods": ["meta.get", "meta.find", "meta.submit", "meta.distinct", "meta.lastVideos", "meta.search", "names.movie", "names.series", "index.get", "stats.get"],
+    "manifest": {
+      "methods": ["meta.get", "meta.find", "meta.submit", "meta.distinct", "meta.lastVideos", "meta.search", "names.movie", "names.series", "index.get", "stats.get"],
+      "name": "Cinemeta",
+      "description": "The official add-on for info from IMDB, TheTVDB, TheMovieDB and Fanart.tv",
+      "id": "com.linvo.cinemeta",
+      "searchDebounce": 150,
+      "repository": "http://github.com/Ivshti/stremio-cinemeta",
+      "endpoint": "http://cinemeta.strem.io/stremioget/stremio/v1",
+      "idProperty": "imdb_id",
+      "types": ["series", "movie"],
+      "filter": {
+        "query.imdb_id": {
+          "$exists": true
+        },
+        "projection.imdb_id": {
+          "$exists": true
+        },
+        "query.moviedb_id": {
+          "$exists": true
+        },
+        "query.type": {
+          "$in": ["series", "movie"]
+        },
+        "type": {
+          "$in": ["series", "movie"]
+        },
+        "withMeta": {
+          "$exists": true
+        }
+      },
+      "version": "3.0.14"
+    }
+  }
+}

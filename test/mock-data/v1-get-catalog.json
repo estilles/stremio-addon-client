@@ -1,0 +1,3797 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+    {
+      "imdb_id": "tt1190634",
+      "cast": ["Karl Urban", "Jack Quaid", "Antony Starr"],
+      "description": "A group of vigilantes set out to take down corrupt superheroes who abuse their superpowers.",
+      "genre": ["Action", "Comedy", "Crime"],
+      "imdbRating": "8.6",
+      "name": "The Boys",
+      "released": "2019-07-26T00:00:00.000Z",
+      "runtime": "64 min",
+      "slug": "series/the-boys-1190634",
+      "type": "series",
+      "writer": ["Eric Kripke"],
+      "year": "2019–2026",
+      "popularities": {
+        "moviedb": 604.9178,
+        "stremio": 20.1639266666667,
+        "stremio_lib": 0,
+        "trakt": 19458
+      },
+      "director": [],
+      "status": "Continuing",
+      "poster": "https://images.metahub.space/poster/small/tt1190634/img",
+      "background": "https://images.metahub.space/background/medium/tt1190634/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1190634/img",
+      "awards": "Won 4 Primetime Emmys. 26 wins & 97 nominations total",
+      "trailers": [
+        {
+          "source": "tcrNsIaQkb4",
+          "type": "Trailer"
+        },
+        {
+          "source": "CD46c08MsHg",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 20.1639266666667,
+      "id": "tt1190634"
+    },
+    {
+      "imdb_id": "tt9813792",
+      "name": "From",
+      "popularities": {
+        "trakt": 4881,
+        "moviedb": 569.5505,
+        "stremio": 18.9850166666667,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Harold Perrineau", "Catalina Sandino Moreno", "Eion Bailey"],
+      "description": "From is set in a seemingly ordinary town with an extraordinary secret. The series follows the residents as they encounter unexplained phenomena that intensify with the onset of night. As everyday life is disrupted by mysterious fo...",
+      "genre": ["Drama", "Horror", "Mystery"],
+      "imdbRating": "7.8",
+      "poster": "https://images.metahub.space/poster/small/tt9813792/img",
+      "released": "2022-02-20T00:00:00.000Z",
+      "slug": "series/from-9813792",
+      "writer": ["John Griffin"],
+      "year": "2022–",
+      "status": "Continuing",
+      "director": [],
+      "background": "https://images.metahub.space/background/medium/tt9813792/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9813792/img",
+      "awards": "2 wins & 32 nominations total",
+      "runtime": "50 min",
+      "trailers": [
+        {
+          "source": "pDHqAj4eJcM",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 18.9850166666667,
+      "id": "tt9813792"
+    },
+    {
+      "imdb_id": "tt10394706",
+      "name": "Deathstroke: Knights & Dragons",
+      "popularities": {
+        "trakt": 2,
+        "moviedb": 394.094,
+        "stremio": 13.1364666666667,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Michael Chiklis", "Sasha Alexander", "Asher Bishop"],
+      "description": "Ten years ago, Slade Wilson-aka the super-assassin called Deathstroke-made a tragic mistake and his wife and son paid a terrible price. Now, a decade later, Wilson's family is threatened once again.",
+      "genre": ["Animation", "Action", "Adventure"],
+      "imdbRating": "6.6",
+      "poster": "https://images.metahub.space/poster/small/tt10394706/img",
+      "released": "2020-01-06T00:00:00.000Z",
+      "slug": "series/deathstroke-knights-dragons-10394706",
+      "year": "2020",
+      "director": [],
+      "writer": [],
+      "trailers": [
+        {
+          "source": "MsdVLe2xi9g",
+          "type": "Trailer"
+        }
+      ],
+      "runtime": "39 min",
+      "status": "Ended",
+      "background": "https://images.metahub.space/background/medium/tt10394706/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10394706/img",
+      "popularity": 13.1364666666667,
+      "id": "tt10394706"
+    },
+    {
+      "imdb_id": "tt8772296",
+      "cast": ["Zendaya", "Hunter Schafer", "Maude Apatow"],
+      "description": "A group of teenagers experience the ups and downs of love and friendship in a world of social networks, sex, drugs, and violence.",
+      "imdbRating": "8.2",
+      "name": "Euphoria",
+      "released": "2019-06-16T00:00:00.000Z",
+      "slug": "series/euphoria-8772296",
+      "type": "series",
+      "writer": ["Sam Levinson"],
+      "year": "2019–2026",
+      "status": "Continuing",
+      "popularities": {
+        "moviedb": 303.9223,
+        "stremio": 10.1307433333333,
+        "stremio_lib": 0,
+        "trakt": 3957
+      },
+      "director": [],
+      "genre": ["Drama"],
+      "poster": "https://images.metahub.space/poster/small/tt8772296/img",
+      "runtime": "59 min",
+      "background": "https://images.metahub.space/background/medium/tt8772296/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8772296/img",
+      "awards": "Won 9 Primetime Emmys. 42 wins & 105 nominations total",
+      "trailers": [
+        {
+          "source": "UR4Pxgnm-GA",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 10.1307433333333,
+      "id": "tt8772296"
+    },
+    {
+      "imdb_id": "tt7587890",
+      "name": "The Rookie",
+      "cast": ["Nathan Fillion", "Alyssa Diaz", "Richard T. Jones"],
+      "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife ...",
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "8.0",
+      "poster": "https://images.metahub.space/poster/small/tt7587890/img",
+      "released": "2018-10-16T00:00:00.000Z",
+      "runtime": "44 min",
+      "slug": "series/the-rookie-7587890",
+      "type": "series",
+      "year": "2018–",
+      "popularities": {
+        "moviedb": 300.9863,
+        "trakt": 5187,
+        "stremio": 10.0328766666667,
+        "stremio_lib": 0
+      },
+      "status": "Continuing",
+      "director": [],
+      "writer": ["Alexi Hawley"],
+      "background": "https://images.metahub.space/background/medium/tt7587890/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7587890/img",
+      "awards": "Nominated for 5 Primetime Emmys. 3 wins & 8 nominations total",
+      "trailers": [
+        {
+          "source": "8BPlx6eK1vc",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 10.0328766666667,
+      "id": "tt7587890"
+    },
+    {
+      "awards": "Won 6 Primetime Emmys. 59 wins & 181 nominations total",
+      "cast": ["Mariska Hargitay", "Christopher Meloni", "Ice-T"],
+      "description": "Follows the NYPD's specially trained squad of detectives who investigate sex crimes, including rape, paedophilia, child abuse, human trafficking and domestic violence.",
+      "director": null,
+      "dvdRelease": "2010-01-19T00:00:00.000Z",
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "8.1",
+      "imdb_id": "tt0203259",
+      "name": "Law & Order: Special Victims Unit",
+      "popularity": 9.40903666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0203259/img",
+      "released": "1999-09-20T00:00:00.000Z",
+      "runtime": "44 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Dick Wolf"],
+      "year": "1999–",
+      "background": "https://images.metahub.space/background/medium/tt0203259/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0203259/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 282.2711,
+        "trakt": 767,
+        "stremio": 9.40903666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/law-order-special-victims-unit-0203259",
+      "id": "tt0203259"
+    },
+    {
+      "awards": "Won 6 Primetime Emmys. 50 wins & 207 nominations total",
+      "cast": ["Jerry Orbach", "Jesse L. Martin", "Dennis Farina"],
+      "description": "Two Part drama which focuses on the New York criminal Justice System by showing a violent crime investigated by police detectives in the first half and then the trial of the accused in court by the prosecutors in the second half.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "7.8",
+      "imdb_id": "tt0098844",
+      "name": "Law & Order",
+      "popularity": 9.00755666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0098844/img",
+      "released": "1990-09-13T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Dick Wolf", "Rick Eid"],
+      "year": "1990–",
+      "logo": "https://images.metahub.space/logo/medium/tt0098844/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 270.2267,
+        "trakt": 346,
+        "stremio": 9.00755666666667,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt0098844/img",
+      "slug": "series/law-order-0098844",
+      "trailers": [
+        {
+          "source": "RzN8cPlcMTU",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0098844"
+    },
+    {
+      "awards": "Nominated for 1 Primetime Emmy. 3 nominations total",
+      "cast": ["Maurice Roëves", "Gina Bellman", "Lina Sastri"],
+      "description": "The tribes of Israel need to defeat the superior might of the Philistines: \"Now appoint a king to lead us, such as all the other nations have.\" (I Samuel, 8:5). And so the prophet Samuel gives the Hebrews their first king, Saul, a...",
+      "director": ["Robert Markowitz"],
+      "dvdRelease": "2002-02-04T00:00:00.000Z",
+      "genre": ["Adventure", "Biography", "Drama"],
+      "imdbRating": "6.9",
+      "imdb_id": "tt0118933",
+      "name": "David",
+      "popularity": 8.94237333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0118933/img",
+      "released": "1997-04-06T00:00:00.000Z",
+      "runtime": "43 min",
+      "trailers": [],
+      "type": "series",
+      "writer": ["Larry Gross (teleplay)"],
+      "year": "1997",
+      "popularities": {
+        "moviedb": 277.7613,
+        "stremio": 8.94237333333333,
+        "trakt": 1,
+        "stremio_lib": 0
+      },
+      "slug": "series/david-0118933",
+      "background": "https://images.metahub.space/background/medium/tt0118933/img",
+      "status": "Continuing",
+      "logo": "https://images.metahub.space/logo/medium/tt0118933/img",
+      "id": "tt0118933"
+    },
+    {
+      "awards": "Nominated for 3 Primetime Emmys. 27 wins & 45 nominations total",
+      "cast": ["Sean Murray", "David McCallum", "Mark Harmon"],
+      "description": "Naval Criminal Investigative Service agents investigate criminal cases connected to Navy and Marine Corps personnel.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "7.8",
+      "imdb_id": "tt0364845",
+      "name": "NCIS",
+      "popularity": 7.82591666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0364845/img",
+      "released": "2003-09-23T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Donald P. Bellisario", "Don McGill"],
+      "year": "2003–",
+      "background": "https://images.metahub.space/background/medium/tt0364845/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0364845/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "SCM": 1,
+        "moviedb": 234.7775,
+        "trakt": 2595,
+        "stremio": 7.82591666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/ncis-0364845",
+      "trailers": [
+        {
+          "source": "BhtDgn31XZo",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0364845"
+    },
+    {
+      "awards": "Nominated for 3 Primetime Emmys. 37 wins & 126 nominations total",
+      "cast": ["Jared Padalecki", "Jensen Ackles", "Jim Beaver"],
+      "description": "Two brothers follow their father's footsteps as hunters, fighting evil supernatural beings of many kinds, including monsters, demons, and gods that roam the earth.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Drama", "Fantasy", "Horror"],
+      "imdbRating": "8.4",
+      "imdb_id": "tt0460681",
+      "name": "Supernatural",
+      "popularity": 7.22229666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0460681/img",
+      "released": "2005-09-13T00:00:00.000Z",
+      "runtime": "42 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Eric Kripke"],
+      "year": "2005–2020",
+      "background": "https://images.metahub.space/background/medium/tt0460681/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0460681/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 3,
+        "SCM": 230,
+        "EXMD": 0,
+        "ALLIANCE": 144.5,
+        "EJD": 0,
+        "moviedb": 216.6689,
+        "trakt": 742,
+        "stremio": 7.22229666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/supernatural-0460681",
+      "trailers": [
+        {
+          "source": "yy96yJjkvjo",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0460681"
+    },
+    {
+      "awards": "Nominated for 1 Primetime Emmy. 4 wins & 16 nominations total",
+      "cast": ["Simon Baker", "Robin Tunney", "Tim Kang"],
+      "description": "Famous \"psychic\", Patrick Jane, outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "8.2",
+      "imdb_id": "tt1196946",
+      "name": "The Mentalist",
+      "popularity": 7.21218666666667,
+      "poster": "https://images.metahub.space/poster/small/tt1196946/img",
+      "released": "2008-09-23T00:00:00.000Z",
+      "runtime": "43 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Bruno Heller"],
+      "year": "2008–2015",
+      "background": "https://images.metahub.space/background/medium/tt1196946/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1196946/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 6,
+        "SCM": 1,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 216.3656,
+        "trakt": 454,
+        "stremio": 7.21218666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/the-mentalist-1196946",
+      "trailers": [
+        {
+          "source": "nn2Q69pSC_M",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1196946"
+    },
+    {
+      "awards": "Won 4 Primetime Emmys. 90 wins & 253 nominations total",
+      "cast": ["Ellen Pompeo", "Chandra Wilson", "James Pickens Jr."],
+      "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Drama", "Romance"],
+      "imdbRating": "7.6",
+      "imdb_id": "tt0413573",
+      "name": "Grey's Anatomy",
+      "popularity": 7.01678,
+      "poster": "https://images.metahub.space/poster/small/tt0413573/img",
+      "released": "2005-03-27T00:00:00.000Z",
+      "runtime": "43 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Shonda Rhimes"],
+      "year": "2005–",
+      "background": "https://images.metahub.space/background/medium/tt0413573/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0413573/img",
+      "popularities": {
+        "SCM": 22.5,
+        "PXS_TEST": 0,
+        "EXMD": 1,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 210.5034,
+        "trakt": 1164,
+        "stremio": 7.01678,
+        "stremio_lib": 0
+      },
+      "slug": "series/greys-anatomy-0413573",
+      "id": "tt0413573"
+    },
+    {
+      "awards": "Won 37 Primetime Emmys. 187 wins & 384 nominations total",
+      "cast": ["Dan Castellaneta", "Nancy Cartwright", "Julie Kavner"],
+      "description": "The satiric half-hour adventures of a working-class family in the misfit city of Springfield.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Animation", "Comedy"],
+      "imdbRating": "8.6",
+      "imdb_id": "tt0096697",
+      "name": "The Simpsons",
+      "popularity": 6.66167333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0096697/img",
+      "released": "1989-12-17T00:00:00.000Z",
+      "runtime": "24 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["James L. Brooks", "Matt Groening", "Sam Simon"],
+      "year": "1989–",
+      "background": "https://images.metahub.space/background/medium/tt0096697/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+      "popularities": {
+        "SCM": 16,
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 199.8502,
+        "trakt": 967,
+        "stremio": 6.66167333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/the-simpsons-0096697",
+      "trailers": [
+        {
+          "source": "_jgYEYERYFQ",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0096697"
+    },
+    {
+      "awards": "Nominated for 3 Primetime Emmys. 24 wins & 35 nominations total",
+      "cast": ["Kirsten Vangsness", "A.J. Cook", "Matthew Gray Gubler"],
+      "description": "The FBI's Behavioral Analysis Unit in Quantico helps police solve violent serial crimes using profiling. Team members analyze evidence and psychology to catch unknown subjects, but their demanding work affects personal lives.",
+      "director": null,
+      "dvdRelease": "2007-06-12T00:00:00.000Z",
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "8.1",
+      "imdb_id": "tt0452046",
+      "name": "Criminal Minds",
+      "popularity": 6.60759333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0452046/img",
+      "released": "2005-09-22T00:00:00.000Z",
+      "runtime": "46 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Jeff Davis"],
+      "year": "2005–",
+      "background": "https://images.metahub.space/background/medium/tt0452046/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0452046/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "SCM": 30,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 198.2278,
+        "trakt": 350,
+        "stremio": 6.60759333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/criminal-minds-0452046",
+      "trailers": [
+        {
+          "source": "NTYxiJBbEZk",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0452046"
+    },
+    {
+      "awards": "Won 59 Primetime Emmys. 396 wins & 655 nominations total",
+      "cast": ["Emilia Clarke", "Peter Dinklage", "Kit Harington"],
+      "description": "Nine noble families fight for control over the lands of Westeros, while an ancient enemy returns after being dormant for millennia.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Adventure", "Drama"],
+      "imdbRating": "9.2",
+      "imdb_id": "tt0944947",
+      "name": "Game of Thrones",
+      "popularity": 6.28450666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0944947/img",
+      "released": "2011-04-17T00:00:00.000Z",
+      "runtime": "57 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["David Benioff", "D.B. Weiss"],
+      "year": "2011–2019",
+      "background": "https://images.metahub.space/background/medium/tt0944947/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0944947/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 4,
+        "SCM": 88,
+        "EXMD": 1,
+        "ALLIANCE": 88,
+        "EJD": 49,
+        "moviedb": 188.3852,
+        "trakt": 942,
+        "stremio": 6.28450666666667,
+        "stremio_lib": 0.005
+      },
+      "slug": "series/game-of-thrones-0944947",
+      "trailers": [
+        {
+          "source": "KPLWWIOCOOQ",
+          "type": "Trailer"
+        },
+        {
+          "source": "BpJYNVhGf1s",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0944947"
+    },
+    {
+      "imdb_id": "tt6741278",
+      "cast": ["Steven Yeun", "J.K. Simmons", "Sandra Oh"],
+      "description": "When 17-year-old Mark Grayson inherits superpowers, he becomes the superhero Invincible.",
+      "genre": ["Animation", "Action", "Adventure"],
+      "imdbRating": "8.7",
+      "name": "Invincible",
+      "released": "2021-03-26T00:00:00.000Z",
+      "slug": "series/invincible-6741278",
+      "type": "series",
+      "writer": ["Robert Kirkman", "Ryan Ottley", "Cory Walker"],
+      "year": "2021–",
+      "popularities": {
+        "moviedb": 187.9053,
+        "stremio": 6.26351,
+        "stremio_lib": 0,
+        "trakt": 1872
+      },
+      "director": [],
+      "status": "Continuing",
+      "poster": "https://images.metahub.space/poster/small/tt6741278/img",
+      "background": "https://images.metahub.space/background/medium/tt6741278/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6741278/img",
+      "awards": "Nominated for 2 Primetime Emmys. 5 wins & 20 nominations total",
+      "runtime": "50 min",
+      "trailers": [
+        {
+          "source": "-bfAVpuko5o",
+          "type": "Trailer"
+        },
+        {
+          "source": "JuMiq7eg91M",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 6.26351,
+      "id": "tt6741278"
+    },
+    {
+      "awards": "Won 9 Primetime Emmys. 37 wins & 122 nominations total",
+      "cast": ["Seth MacFarlane", "Alex Borstein", "Seth Green"],
+      "description": "In a wacky Rhode Island town, a dysfunctional family strives to cope with everyday life as they are thrown from one crazy scenario to another.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Animation", "Comedy"],
+      "imdbRating": "8.1",
+      "imdb_id": "tt0182576",
+      "name": "Family Guy",
+      "popularity": 6.17719666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0182576/img",
+      "released": "1999-01-31T00:00:00.000Z",
+      "runtime": "22 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Seth MacFarlane", "David Zuckerman"],
+      "year": "1999–",
+      "background": "https://images.metahub.space/background/medium/tt0182576/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0182576/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 1,
+        "SCM": 4,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 185.3159,
+        "trakt": 1734,
+        "stremio": 6.17719666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/family-guy-0182576",
+      "trailers": [
+        {
+          "source": "J32iwo65RMc",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0182576"
+    },
+    {
+      "awards": "Nominated for 2 Primetime Emmys. 8 wins & 42 nominations total",
+      "cast": ["Emily Deschanel", "David Boreanaz", "Michaela Conlin"],
+      "description": "F.B.I. Special Agent Seeley Booth teams up with the Jeffersonian's top anthropologist, Dr. Temperance Brennan, to investigate cases where all that's left of the victims are their bones.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "7.8",
+      "imdb_id": "tt0460627",
+      "name": "Bones",
+      "popularity": 5.42733333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0460627/img",
+      "released": "2005-09-13T00:00:00.000Z",
+      "runtime": "46 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Hart Hanson"],
+      "year": "2005–2017",
+      "background": "https://images.metahub.space/background/medium/tt0460627/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0460627/img",
+      "popularities": {
+        "SCM": 1,
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 162.82,
+        "trakt": 217,
+        "stremio": 5.42733333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/bones-0460627",
+      "id": "tt0460627"
+    },
+    {
+      "awards": "Won 2 Primetime Emmys. 15 wins & 33 nominations total",
+      "cast": ["Jimmy Fallon", "The Roots", "Steve Higgins"],
+      "description": "Jimmy Fallon hosts the Tonight Show and interviews celebrities, plays games with them and has a musical or comedic guest perform.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Music", "Talk-Show"],
+      "imdbRating": "7.0",
+      "imdb_id": "tt3444938",
+      "name": "The Tonight Show Starring Jimmy Fallon",
+      "popularity": 5.41155333333333,
+      "poster": "https://images.metahub.space/poster/small/tt3444938/img",
+      "released": "2014-02-17T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": null,
+      "year": "2014–",
+      "background": "https://images.metahub.space/background/medium/tt3444938/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 162.3466,
+        "trakt": 4,
+        "stremio": 5.41155333333333,
+        "stremio_lib": 0
+      },
+      "logo": "https://images.metahub.space/logo/medium/tt3444938/img",
+      "slug": "series/the-tonight-show-starring-jimmy-fallon-3444938",
+      "trailers": [
+        {
+          "source": "q-0YafsWK_M",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt3444938"
+    },
+    {
+      "awards": "Won 1 Primetime Emmy. 3 wins & 33 nominations total",
+      "cast": ["James Spader", "Megan Boone", "Diego Klattenhoff"],
+      "description": "A new FBI profiler, Elizabeth Keen, has her entire life uprooted when a mysterious criminal, Raymond Reddington, who has eluded capture for decades, turns himself in and insists on speaking only to her.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "7.9",
+      "imdb_id": "tt2741602",
+      "name": "The Blacklist",
+      "popularity": 5.26739333333333,
+      "poster": "https://images.metahub.space/poster/small/tt2741602/img",
+      "released": "2013-09-23T00:00:00.000Z",
+      "runtime": "43 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Jon Bokenkamp"],
+      "year": "2013–2023",
+      "background": "https://images.metahub.space/background/medium/tt2741602/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2741602/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 1,
+        "SCM": 130,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 158.0218,
+        "trakt": 255,
+        "stremio": 5.26739333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/the-blacklist-2741602",
+      "trailers": [
+        {
+          "source": "JGBIimq1I3A",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt2741602"
+    },
+    {
+      "awards": "Won 2 Primetime Emmys. 33 wins & 136 nominations total",
+      "cast": ["Zach Braff", "Donald Faison", "Sarah Chalke"],
+      "description": "After years apart, best friends JD and Turk reunite at Sacred Heart hospital, where they face modern medical challenges alongside fresh faces while keeping their legendary friendship alive.",
+      "director": null,
+      "dvdRelease": "2017-05-22T00:00:00.000Z",
+      "genre": ["Comedy", "Drama"],
+      "imdbRating": "8.4",
+      "imdb_id": "tt0285403",
+      "name": "Scrubs",
+      "popularity": 5.23204,
+      "poster": "https://images.metahub.space/poster/small/tt0285403/img",
+      "released": "2001-10-02T00:00:00.000Z",
+      "runtime": "1 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Bill Lawrence"],
+      "year": "2001–",
+      "background": "https://images.metahub.space/background/medium/tt0285403/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0285403/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 156.9612,
+        "trakt": 480,
+        "stremio": 5.23204,
+        "stremio_lib": 0
+      },
+      "slug": "series/scrubs-0285403",
+      "trailers": [
+        {
+          "source": "zOgb3KIJDY8",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0285403"
+    },
+    {
+      "awards": "Won 4 Primetime Emmys. 17 wins & 68 nominations total",
+      "cast": ["Emmy Rossum", "William H. Macy", "Jeremy Allen White"],
+      "description": "A scrappy, feisty, fiercely loyal Chicago family makes no apologies.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Drama"],
+      "imdbRating": "8.5",
+      "imdb_id": "tt1586680",
+      "name": "Shameless",
+      "popularity": 5.12541666666667,
+      "poster": "https://images.metahub.space/poster/small/tt1586680/img",
+      "released": "2011-01-09T00:00:00.000Z",
+      "runtime": "54 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Paul Abbott", "John Wells"],
+      "year": "2011–2021",
+      "background": "https://images.metahub.space/background/medium/tt1586680/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1586680/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "SCM": 8,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 153.7625,
+        "trakt": 271,
+        "stremio": 5.12541666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/shameless-1586680",
+      "trailers": [
+        {
+          "source": "9tvkYS5cA58",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1586680"
+    },
+    {
+      "awards": "Won 5 Primetime Emmys. 58 wins & 140 nominations total",
+      "cast": ["Hugh Laurie", "Omar Epps", "Robert Sean Leonard"],
+      "description": "Using a crack team of doctors and his wits, an antisocial maverick doctor specializing in diagnostic medicine does whatever it takes to solve puzzling cases that come his way.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Drama"],
+      "imdbRating": "8.7",
+      "imdb_id": "tt0412142",
+      "name": "House",
+      "popularity": 5.07613333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0412142/img",
+      "released": "2004-11-16T00:00:00.000Z",
+      "runtime": "44 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["David Shore"],
+      "year": "2004–2012",
+      "background": "https://images.metahub.space/background/medium/tt0412142/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0412142/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 152.284,
+        "trakt": 377,
+        "stremio": 5.07613333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/house-0412142",
+      "trailers": [
+        {
+          "source": "MczMB8nU1sY",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0412142"
+    },
+    {
+      "awards": "1 win & 10 nominations total",
+      "cast": ["John Nettles", "Jane Wymark", "Barry Jackson"],
+      "description": "A veteran Detective Chief Inspector and his young Sergeant investigate murders around the regional community of Midsomer County.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "7.9",
+      "imdb_id": "tt0118401",
+      "name": "Midsomer Murders",
+      "popularity": 4.88664333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0118401/img",
+      "released": "1998-06-28T00:00:00.000Z",
+      "runtime": "91 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Caroline Graham"],
+      "year": "1997–",
+      "logo": "https://images.metahub.space/logo/medium/tt0118401/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 146.5993,
+        "trakt": 203,
+        "stremio": 4.88664333333333,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt0118401/img",
+      "slug": "series/midsomer-murders-0118401",
+      "trailers": [
+        {
+          "source": "ym8b4UJDqcw",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0118401"
+    },
+    {
+      "awards": "Won 6 Primetime Emmys. 68 wins & 127 nominations total",
+      "cast": ["William Petersen", "Laurence Fishburne", "Ted Danson"],
+      "description": "A team of Crime Scene Investigators (CSI's) work with the Las Vegas Police Department (LVPD) to solve crimes by using advanced scientific methods and technology in Las Vegas, Nevada.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "7.7",
+      "imdb_id": "tt0247082",
+      "name": "CSI: Crime Scene Investigation",
+      "popularity": 4.88556,
+      "poster": "https://images.metahub.space/poster/small/tt0247082/img",
+      "released": "2000-10-06T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Anthony E. Zuiker"],
+      "year": "2000–2015",
+      "background": "https://images.metahub.space/background/medium/tt0247082/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0247082/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 146.5668,
+        "trakt": 84,
+        "stremio": 4.88556,
+        "stremio_lib": 0
+      },
+      "slug": "series/csi-crime-scene-investigation-0247082",
+      "trailers": [
+        {
+          "source": "ApT1EYvrwuk",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0247082"
+    },
+    {
+      "awards": "Won 5 Primetime Emmys. 61 wins & 211 nominations total",
+      "cast": ["Steve Carell", "Jenna Fischer", "John Krasinski"],
+      "description": "A mockumentary on a group of typical office workers, where the workday consists of ego clashes, inappropriate behavior, tedium and romance.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy"],
+      "imdbRating": "9.0",
+      "imdb_id": "tt0386676",
+      "name": "The Office",
+      "popularity": 4.83054333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0386676/img",
+      "released": "2005-03-24T00:00:00.000Z",
+      "runtime": "22 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Greg Daniels"],
+      "year": "2005–2013",
+      "background": "https://images.metahub.space/background/medium/tt0386676/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0386676/img",
+      "popularities": {
+        "SCM": 1,
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 144.9163,
+        "trakt": 861,
+        "stremio": 4.83054333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/the-office-0386676",
+      "trailers": [
+        {
+          "source": "-C2z-nshFts",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0386676"
+    },
+    {
+      "awards": "Won 3 Primetime Emmys. 35 wins & 155 nominations total",
+      "cast": ["Tom Welling", "Michael Rosenbaum", "Allison Mack"],
+      "description": "A young Clark Kent struggles to find his place in the world as he learns to harness his alien powers for good and deals with the typical troubles of teenage life in Smallville, Kansas.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Adventure", "Drama"],
+      "imdbRating": "7.5",
+      "imdb_id": "tt0279600",
+      "name": "Smallville",
+      "popularity": 4.82920333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0279600/img",
+      "released": "2001-10-16T00:00:00.000Z",
+      "runtime": "1 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Alfred Gough", "Miles Millar"],
+      "year": "2001–2011",
+      "background": "https://images.metahub.space/background/medium/tt0279600/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0279600/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 1,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "SCM": 1,
+        "moviedb": 144.8761,
+        "trakt": 213,
+        "stremio": 4.82920333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/smallville-0279600",
+      "trailers": [
+        {
+          "source": "70Y32si4yb8",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0279600"
+    },
+    {
+      "imdb_id": "tt17220216",
+      "name": "Monarch: Legacy of Monsters",
+      "type": "series",
+      "cast": ["Anna Sawai", "Kiersey Clemons", "Ren Watabe"],
+      "description": "Set after the battle between Godzilla and the Titans, revealing that monsters are real, follows one family's journey to uncover its buried secrets and a legacy linking them to Monarch.",
+      "genre": ["Action", "Adventure", "Sci-Fi"],
+      "imdbRating": "7.0",
+      "released": "2023-11-17T00:00:00.000Z",
+      "slug": "series/monarch-legacy-of-monsters-17220216",
+      "year": "2023–",
+      "popularities": {
+        "moviedb": 143.4817,
+        "stremio": 4.78272333333333,
+        "stremio_lib": 0,
+        "trakt": 1622
+      },
+      "poster": "https://images.metahub.space/poster/small/tt17220216/img",
+      "runtime": "46 min",
+      "status": "Continuing",
+      "director": [],
+      "writer": ["Chris Black", "Matt Fraction"],
+      "background": "https://images.metahub.space/background/medium/tt17220216/img",
+      "logo": "https://images.metahub.space/logo/medium/tt17220216/img",
+      "trailers": [
+        {
+          "source": "oNjnEFEheh4",
+          "type": "Trailer"
+        },
+        {
+          "source": "JLHsM4bpfxY",
+          "type": "Trailer"
+        }
+      ],
+      "awards": "4 wins & 11 nominations total",
+      "popularity": 4.78272333333333,
+      "id": "tt17220216"
+    },
+    {
+      "awards": "Won 9 Primetime Emmys. 30 wins & 73 nominations total",
+      "cast": ["Jon Cryer", "Ashton Kutcher", "Angus T. Jones"],
+      "description": "A hedonistic jingle writer's free-wheeling life comes to an abrupt halt when his brother and 10-year-old nephew move into his beach-front house.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Romance"],
+      "imdbRating": "7.1",
+      "imdb_id": "tt0369179",
+      "name": "Two and a Half Men",
+      "popularity": 4.78247333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0369179/img",
+      "released": "2003-09-22T00:00:00.000Z",
+      "runtime": "25 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Lee Aronsohn", "Chuck Lorre"],
+      "year": "2003–2015",
+      "background": "https://images.metahub.space/background/medium/tt0369179/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0369179/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "SCM": 30,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 143.4742,
+        "trakt": 338,
+        "stremio": 4.78247333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/two-and-a-half-men-0369179",
+      "trailers": [
+        {
+          "source": "E7ap_eCWxYI",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0369179"
+    },
+    {
+      "awards": "Won 16 Primetime Emmys. 172 wins & 269 nominations total",
+      "cast": ["Bryan Cranston", "Aaron Paul", "Anna Gunn"],
+      "description": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student to secure his family's future.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Thriller"],
+      "imdbRating": "9.5",
+      "imdb_id": "tt0903747",
+      "name": "Breaking Bad",
+      "popularity": 4.73286666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+      "released": "2008-01-20T00:00:00.000Z",
+      "runtime": "49 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Vince Gilligan"],
+      "year": "2008–2013",
+      "background": "https://images.metahub.space/background/medium/tt0903747/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0903747/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 3,
+        "SCM": 6,
+        "EXMD": 1,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 141.986,
+        "trakt": 626,
+        "stremio": 4.73286666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/breaking-bad-0903747",
+      "trailers": [
+        {
+          "source": "XZ8daibM3AE",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0903747"
+    },
+    {
+      "imdb_id": "tt4574334",
+      "popularities": {
+        "trakt": 429,
+        "moviedb": 137.5071,
+        "stremio": 4.58357,
+        "stremio_lib": 0
+      },
+      "name": "Stranger Things",
+      "year": "2016–2025",
+      "runtime": "65 min",
+      "genre": ["Drama", "Fantasy", "Horror"],
+      "released": "2016-07-15T00:00:00.000Z",
+      "director": null,
+      "writer": ["Matt Duffer", "Ross Duffer"],
+      "cast": ["Millie Bobby Brown", "Finn Wolfhard", "Winona Ryder"],
+      "imdbRating": "8.6",
+      "poster": "https://images.metahub.space/poster/small/tt4574334/img",
+      "description": "In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries.",
+      "awards": "Won 12 Primetime Emmys. 122 wins & 335 nominations total",
+      "dvdRelease": null,
+      "type": "series",
+      "status": "Ended",
+      "popularity": 4.58357,
+      "background": "https://images.metahub.space/background/medium/tt4574334/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4574334/img",
+      "slug": "series/stranger-things-4574334",
+      "trailers": [
+        {
+          "source": "mnd7sFt5c3A",
+          "type": "Trailer"
+        },
+        {
+          "source": "b9EkMc79ZSU",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt4574334"
+    },
+    {
+      "imdb_id": "tt12343534",
+      "name": "Jujutsu Kaisen",
+      "popularities": {
+        "trakt": 527,
+        "moviedb": 135.769,
+        "stremio": 4.52563333333333,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Jun'ya Enoki", "Adam McArthur", "Yuma Uchida"],
+      "description": "After Yuji Itadori swallows a cursed talisman - the finger of a demon - he becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself.",
+      "genre": ["Animation", "Action", "Adventure"],
+      "imdbRating": "8.5",
+      "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+      "released": "2020-10-02T00:00:00.000Z",
+      "slug": "series/jujutsu-kaisen-12343534",
+      "year": "2020–",
+      "status": "Continuing",
+      "director": [],
+      "writer": [],
+      "background": "https://images.metahub.space/background/medium/tt12343534/img",
+      "logo": "https://images.metahub.space/logo/medium/tt12343534/img",
+      "runtime": "24 min",
+      "awards": "33 wins & 43 nominations total",
+      "trailers": [
+        {
+          "source": "VpO6APNqY1c",
+          "type": "Trailer"
+        },
+        {
+          "source": "pkKu9hLT-t8",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 4.52563333333333,
+      "id": "tt12343534"
+    },
+    {
+      "awards": "Won 1 BAFTA Award. 25 wins & 56 nominations total",
+      "cast": ["Cillian Murphy", "Paul Anderson", "Sophie Rundle"],
+      "description": "A gangster family epic set in 1919 Birmingham, England; centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama"],
+      "imdbRating": "8.7",
+      "imdb_id": "tt2442560",
+      "name": "Peaky Blinders",
+      "popularity": 4.40159333333333,
+      "poster": "https://images.metahub.space/poster/small/tt2442560/img",
+      "released": "2014-09-30T00:00:00.000Z",
+      "runtime": "59 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Steven Knight"],
+      "year": "2013–2022",
+      "background": "https://images.metahub.space/background/medium/tt2442560/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 132.0478,
+        "trakt": 396,
+        "stremio": 4.40159333333333,
+        "stremio_lib": 0
+      },
+      "logo": "https://images.metahub.space/logo/medium/tt2442560/img",
+      "slug": "series/peaky-blinders-2442560",
+      "trailers": [
+        {
+          "source": "EM12mcTEI88",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt2442560"
+    },
+    {
+      "awards": "Nominated for 11 Primetime Emmys. 2 wins & 52 nominations total",
+      "cast": ["Seth Meyers", "The 8G Band", "Fred Armisen"],
+      "description": "Seth Meyers hosts a late-night talk show.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Talk-Show"],
+      "imdbRating": "6.3",
+      "imdb_id": "tt3513388",
+      "name": "Late Night with Seth Meyers",
+      "popularity": 4.40083666666667,
+      "poster": "https://images.metahub.space/poster/small/tt3513388/img",
+      "released": "2014-02-24T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": null,
+      "year": "2014–",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 132.0251,
+        "trakt": 69,
+        "stremio": 4.40083666666667,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt3513388/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3513388/img",
+      "slug": "series/late-night-with-seth-meyers-3513388",
+      "trailers": [
+        {
+          "source": "rLwbzGyC6t4",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt3513388"
+    },
+    {
+      "awards": null,
+      "cast": ["Asia Mattu", "Gavin Neal", "Andy Yue"],
+      "description": "Taking place 12 years after the battle against Omega Shenron, The Z fighters, with Goku currently absent, must defend their planet against a group of new Saiyans.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Animation", "Action"],
+      "imdbRating": "6.6",
+      "imdb_id": "tt2565520",
+      "name": "Dragon Ball Absalon",
+      "popularity": 4.29483333333333,
+      "poster": "https://images.metahub.space/poster/small/tt2565520/img",
+      "released": "2012-11-30T00:00:00.000Z",
+      "runtime": "12 min",
+      "type": "series",
+      "writer": null,
+      "year": "2012–",
+      "popularities": {
+        "moviedb": 128.845,
+        "stremio": 4.29483333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/dragon-ball-absalon-2565520",
+      "background": "https://images.metahub.space/background/medium/tt2565520/img",
+      "status": "Ended",
+      "logo": "https://images.metahub.space/logo/medium/tt2565520/img",
+      "id": "tt2565520"
+    },
+    {
+      "imdb_id": "tt2580046",
+      "type": "series",
+      "name": "Miraculous: Tales of Ladybug & Cat Noir",
+      "year": "2015–",
+      "runtime": "24 min",
+      "genre": ["Animation", "Action", "Adventure"],
+      "released": "2015-12-20T00:00:00.000Z",
+      "cast": ["Anouck Hautbois", "Cristina Valenzuela", "Bryce Papenbrook"],
+      "imdbRating": "7.5",
+      "poster": "https://images.metahub.space/poster/small/tt2580046/img",
+      "description": "Marinette and Adrien, two normal teens, transform into the superheroes Ladybug and Cat Noir when a mysterious evil threatens to destroy Paris.",
+      "popularities": {
+        "moviedb": 128.4673,
+        "stremio": 4.28224333333333,
+        "trakt": 4,
+        "stremio_lib": 0
+      },
+      "director": [],
+      "writer": [],
+      "status": "Continuing",
+      "background": "https://images.metahub.space/background/medium/tt2580046/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2580046/img",
+      "slug": "series/miraculous-tales-of-ladybug-cat-noir-2580046",
+      "awards": "2 wins & 1 nomination total",
+      "trailers": [
+        {
+          "source": "XgNrydM9UBI",
+          "type": "Trailer"
+        },
+        {
+          "source": "stejWyijl1A",
+          "type": "Trailer"
+        },
+        {
+          "source": "LkOLnaSGvZw",
+          "type": "Trailer"
+        },
+        {
+          "source": "6ImnuM-pAZk",
+          "type": "Trailer"
+        },
+        {
+          "source": "91RrcGX1HXI",
+          "type": "Trailer"
+        },
+        {
+          "source": "Eo73DkyXywE",
+          "type": "Trailer"
+        },
+        {
+          "source": "04mqq9T6y_c",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 4.28224333333333,
+      "id": "tt2580046"
+    },
+    {
+      "awards": "Nominated for 4 Primetime Emmys. 1 win & 33 nominations total",
+      "cast": ["Seth MacFarlane", "Wendy Schaal", "Scott Grimes"],
+      "description": "The escapades of Stan Smith, a conservative C.I.A. Agent dealing with family life, while keeping America safe.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Animation", "Comedy"],
+      "imdbRating": "7.4",
+      "imdb_id": "tt0397306",
+      "name": "American Dad!",
+      "popularity": 4.22468,
+      "poster": "https://images.metahub.space/poster/small/tt0397306/img",
+      "released": "2005-02-06T00:00:00.000Z",
+      "runtime": "24 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Mike Barker", "Seth MacFarlane", "Matt Weitzman"],
+      "year": "2005–",
+      "background": "https://images.metahub.space/background/medium/tt0397306/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0397306/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 126.7404,
+        "trakt": 923,
+        "stremio": 4.22468,
+        "stremio_lib": 0
+      },
+      "slug": "series/american-dad-0397306",
+      "trailers": [
+        {
+          "source": "apr31MFjg08",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0397306"
+    },
+    {
+      "awards": "2 wins & 4 nominations total",
+      "cast": ["Yoo Jae-suk", "Song Ji-hyo", "Kim Jong-kook"],
+      "description": "Running Man is a reality-variety show where the cast must complete missions at various places to win the race.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Game-Show", "Reality-TV"],
+      "imdbRating": "9.1",
+      "imdb_id": "tt2185037",
+      "name": "Running Man",
+      "popularity": 4.19448666666667,
+      "poster": "https://images.metahub.space/poster/small/tt2185037/img",
+      "released": "2010-07-11T00:00:00.000Z",
+      "runtime": "90 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": null,
+      "year": "2010–",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 125.8346,
+        "trakt": 4,
+        "stremio": 4.19448666666667,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt2185037/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2185037/img",
+      "slug": "series/running-man-2185037",
+      "id": "tt2185037"
+    },
+    {
+      "awards": "1 win & 9 nominations total",
+      "cast": ["Gabriel Macht", "Patrick J. Adams", "Meghan Markle"],
+      "description": "On the run from a drug deal gone bad, brilliant college dropout Mike Ross finds himself working with Harvey Specter, one of New York City's best lawyers.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Drama"],
+      "imdbRating": "8.4",
+      "imdb_id": "tt1632701",
+      "name": "Suits",
+      "popularity": 4.18421,
+      "poster": "https://images.metahub.space/poster/small/tt1632701/img",
+      "released": "2011-06-23T00:00:00.000Z",
+      "runtime": "43 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Aaron Korsh"],
+      "year": "2011–2019",
+      "background": "https://images.metahub.space/background/medium/tt1632701/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1632701/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 7.5,
+        "SCM": 42,
+        "EXMD": 4,
+        "ALLIANCE": 96,
+        "EJD": 0,
+        "moviedb": 125.5263,
+        "trakt": 258,
+        "stremio": 4.18421,
+        "stremio_lib": 0
+      },
+      "slug": "series/suits-1632701",
+      "trailers": [
+        {
+          "source": "cUnkjEIW2-o",
+          "type": "Trailer"
+        },
+        {
+          "source": "ThSi1NL2DUU",
+          "type": "Trailer"
+        },
+        {
+          "source": "2Q18TnxZxLI",
+          "type": "Trailer"
+        },
+        {
+          "source": "85z53bAebsI",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1632701"
+    },
+    {
+      "imdb_id": "tt4052886",
+      "popularity": 4.15520333333333,
+      "name": "Lucifer",
+      "year": "2016–2021",
+      "runtime": "47 min",
+      "genre": ["Crime", "Drama", "Fantasy"],
+      "released": "2016-01-25T00:00:00.000Z",
+      "director": null,
+      "writer": ["Tom Kapinos"],
+      "cast": ["Tom Ellis", "Lauren German", "Kevin Alejandro"],
+      "imdbRating": "8.0",
+      "poster": "https://images.metahub.space/poster/small/tt4052886/img",
+      "description": "Lucifer Morningstar has decided he's had enough of being the dutiful servant in Hell and decides to spend some time on Earth to better understand humanity. He settles in Los Angeles - the City of Angels.",
+      "awards": "Nominated for 1 Primetime Emmy. 2 wins & 20 nominations total",
+      "dvdRelease": null,
+      "type": "series",
+      "status": "Ended",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 124.6561,
+        "trakt": 197,
+        "stremio": 4.15520333333333,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt4052886/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4052886/img",
+      "slug": "series/lucifer-4052886",
+      "trailers": [
+        {
+          "source": "X4bF_quwNtw",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt4052886"
+    },
+    {
+      "awards": "Won 10 Primetime Emmys. 81 wins & 197 nominations total",
+      "cast": ["Jerry Seinfeld", "Julia Louis-Dreyfus", "Michael Richards"],
+      "description": "The continuing misadventures of neurotic New York City stand-up comedian Jerry Seinfeld and his equally neurotic New York City friends.",
+      "director": null,
+      "dvdRelease": "2010-01-25T00:00:00.000Z",
+      "genre": ["Comedy"],
+      "imdbRating": "8.9",
+      "imdb_id": "tt0098904",
+      "name": "Seinfeld",
+      "popularity": 4.14552666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0098904/img",
+      "released": "1989-07-05T00:00:00.000Z",
+      "runtime": "22 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Larry David", "Jerry Seinfeld"],
+      "year": "1989–1998",
+      "background": "https://images.metahub.space/background/medium/tt0098904/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0098904/img",
+      "popularities": {
+        "SCM": 1,
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 124.3658,
+        "trakt": 295,
+        "stremio": 4.14552666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/seinfeld-0098904",
+      "trailers": [
+        {
+          "source": "hQXKyIG_NS4",
+          "type": "Trailer"
+        },
+        {
+          "source": "SOsbYJ4CfTA",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0098904"
+    },
+    {
+      "awards": "Won 30 Primetime Emmys. 94 wins & 264 nominations total",
+      "cast": ["Jon Stewart", "Trevor Noah", "Stephen Colbert"],
+      "description": "A comedy news show featuring humorous takes on top stories.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "News", "Talk-Show"],
+      "imdbRating": "8.3",
+      "imdb_id": "tt0115147",
+      "name": "The Daily Show",
+      "popularity": 4.11411333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0115147/img",
+      "released": "1996-07-22T00:00:00.000Z",
+      "runtime": "27 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Madeleine Smithberg", "Lizz Winstead"],
+      "year": "1996–",
+      "logo": "https://images.metahub.space/logo/medium/tt0115147/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 123.4234,
+        "trakt": 363,
+        "stremio": 4.11411333333333,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt0115147/img",
+      "slug": "series/the-daily-show-0115147",
+      "id": "tt0115147"
+    },
+    {
+      "awards": "Won 6 Primetime Emmys. 79 wins & 231 nominations total",
+      "cast": ["Jennifer Aniston", "Courteney Cox", "Lisa Kudrow"],
+      "description": "The personal and professional lives of six friends living in the Manhattan borough of New York City.",
+      "director": null,
+      "dvdRelease": "2005-11-22T00:00:00.000Z",
+      "genre": ["Comedy", "Romance"],
+      "imdbRating": "8.8",
+      "imdb_id": "tt0108778",
+      "name": "Friends",
+      "popularity": 4.02169,
+      "poster": "https://images.metahub.space/poster/small/tt0108778/img",
+      "released": "1994-09-22T00:00:00.000Z",
+      "runtime": "22 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["David Crane", "Marta Kauffman"],
+      "year": "1994–2004",
+      "background": "https://images.metahub.space/background/medium/tt0108778/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0108778/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 27,
+        "SCM": 38.5,
+        "EXMD": 0,
+        "ALLIANCE": 54,
+        "EJD": 76.5,
+        "moviedb": 120.6507,
+        "trakt": 996,
+        "stremio": 4.02169,
+        "stremio_lib": 0
+      },
+      "slug": "series/friends-0108778",
+      "trailers": [
+        {
+          "source": "H29XSxoKp80",
+          "type": "Trailer"
+        },
+        {
+          "source": "7BLgQ-vRcjs",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0108778"
+    },
+    {
+      "awards": "Won 2 Primetime Emmys. 7 wins & 111 nominations total",
+      "cast": ["Stephen Colbert", "Stay Human", "Jon Batiste"],
+      "description": "Stephen Colbert took over as host, executive producer and writer of THE LATE SHOW on Tuesday, Sept. 8, 2015. The comedy-variety-talk show is broadcast four nights a week from the Ed Sullivan theatre in New York.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Talk-Show"],
+      "imdbRating": "7.1",
+      "imdb_id": "tt3697842",
+      "name": "The Late Show with Stephen Colbert",
+      "popularity": 3.98924333333333,
+      "poster": "https://images.metahub.space/poster/small/tt3697842/img",
+      "released": "2015-09-08T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": null,
+      "year": "2015–2025",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "SCM": 1,
+        "moviedb": 119.6773,
+        "trakt": 219,
+        "stremio": 3.98924333333333,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt3697842/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3697842/img",
+      "slug": "series/the-late-show-with-stephen-colbert-3697842",
+      "trailers": [
+        {
+          "source": "nWufb0qL1xU",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt3697842"
+    },
+    {
+      "awards": "Won 4 Primetime Emmys. 56 wins & 202 nominations total",
+      "cast": ["Michael C. Hall", "Jennifer Carpenter", "David Zayas"],
+      "description": "He's smart. He's lovable. He's Dexter Morgan, America's favorite serial killer, who spends his days solving crimes and his nights committing them.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "8.6",
+      "imdb_id": "tt0773262",
+      "name": "Dexter",
+      "popularity": 3.87602333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0773262/img",
+      "released": "2006-10-01T00:00:00.000Z",
+      "runtime": "53 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["James Manos Jr."],
+      "year": "2006–2013",
+      "background": "https://images.metahub.space/background/medium/tt0773262/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0773262/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "SCM": 16,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 116.2807,
+        "trakt": 363,
+        "stremio": 3.87602333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/dexter-0773262",
+      "trailers": [
+        {
+          "source": "YQeUmSD1c3g",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0773262"
+    },
+    {
+      "imdb_id": "tt27331527",
+      "name": "Man on Fire",
+      "popularities": {
+        "trakt": 1521,
+        "moviedb": 115.996,
+        "stremio": 3.86653333333333,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Yahya Abdul-Mateen II", "Billy Blanco Jr.", "Alex Ozerov-Meyer"],
+      "description": "Follows John Creasy, a wounded former mercenary on a quest to get revenge for the loss of his only companion while defending the daughter of his dead colleague from the forces that tore her family apart.",
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "",
+      "released": "2026-04-30T00:00:00.000Z",
+      "slug": "series/man-on-fire-27331527",
+      "writer": ["Kyle Killen"],
+      "year": "2026–",
+      "poster": "https://images.metahub.space/poster/small/tt27331527/img",
+      "trailers": [
+        {
+          "source": "YqpIKFUrLrk",
+          "type": "Trailer"
+        }
+      ],
+      "director": [],
+      "runtime": "48 min",
+      "status": "Continuing",
+      "popularity": 3.86653333333333,
+      "logo": "https://images.metahub.space/logo/medium/tt27331527/img",
+      "background": "https://images.metahub.space/background/medium/tt27331527/img",
+      "id": "tt27331527"
+    },
+    {
+      "awards": "Won 7 Primetime Emmys. 67 wins & 190 nominations total",
+      "cast": ["Teri Hatcher", "Felicity Huffman", "Marcia Cross"],
+      "description": "A close-knit group of housewives reside in Wisteria Lane. It may appear to be a seemingly perfect neighborhood but it hides many secrets, crimes, forbidden romances and domestic struggles.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Drama", "Mystery"],
+      "imdbRating": "7.6",
+      "imdb_id": "tt0410975",
+      "name": "Desperate Housewives",
+      "popularity": 3.86572,
+      "poster": "https://images.metahub.space/poster/small/tt0410975/img",
+      "released": "2004-10-03T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Marc Cherry"],
+      "year": "2004–2012",
+      "background": "https://images.metahub.space/background/medium/tt0410975/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0410975/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 115.9716,
+        "trakt": 212,
+        "stremio": 3.86572,
+        "stremio_lib": 0
+      },
+      "slug": "series/desperate-housewives-0410975",
+      "trailers": [
+        {
+          "source": "TRQ-Oor0pOE",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0410975"
+    },
+    {
+      "imdb_id": "tt18923754",
+      "name": "Daredevil: Born Again",
+      "type": "series",
+      "cast": ["Charlie Cox", "Vincent D'Onofrio", "Genneya Walton"],
+      "description": "Matt Murdock finds himself on a collision course with Wilson Fisk when their past identities begin to emerge.",
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "8.1",
+      "released": "2025-03-04T00:00:00.000Z",
+      "slug": "series/daredevil-born-again-18923754",
+      "year": "2025–",
+      "popularities": {
+        "moviedb": 115.9514,
+        "stremio": 3.86504666666667,
+        "stremio_lib": 0,
+        "trakt": 11392
+      },
+      "poster": "https://images.metahub.space/poster/small/tt18923754/img",
+      "director": [],
+      "writer": ["Matt Corman", "Chris Ord", "Dario Scardapane"],
+      "runtime": "48 min",
+      "status": "Continuing",
+      "background": "https://images.metahub.space/background/medium/tt18923754/img",
+      "logo": "https://images.metahub.space/logo/medium/tt18923754/img",
+      "trailers": [
+        {
+          "source": "7xALolZzhSM",
+          "type": "Trailer"
+        }
+      ],
+      "awards": "1 win & 7 nominations total",
+      "popularity": 3.86504666666667,
+      "id": "tt18923754"
+    },
+    {
+      "awards": "Won 4 BAFTA 122 wins & 221 nominations total",
+      "cast": ["Jodie Whittaker", "Peter Capaldi", "Pearl Mackie"],
+      "description": "Continuing on from Doctor Who (1963), this revival follows the further adventures of the Doctor and their companions as they encounter various alien threats and save civilizations on different planets and time periods.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Adventure", "Drama", "Sci-Fi"],
+      "imdbRating": "8.5",
+      "imdb_id": "tt0436992",
+      "name": "Doctor Who",
+      "popularity": 3.83444666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0436992/img",
+      "released": "2006-03-17T00:00:00.000Z",
+      "runtime": "47 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Sydney Newman"],
+      "year": "2005–2022",
+      "background": "https://images.metahub.space/background/medium/tt0436992/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0436992/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "SCM": 1,
+        "moviedb": 115.0334,
+        "trakt": 207,
+        "stremio": 3.83444666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/doctor-who-0436992",
+      "trailers": [
+        {
+          "source": "2V_xYubUJFo",
+          "type": "Trailer"
+        },
+        {
+          "source": "MLn1IuAyKaI",
+          "type": "Trailer"
+        },
+        {
+          "source": "RYIu7Qlqh4M",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0436992"
+    },
+    {
+      "imdb_id": "tt6470478",
+      "name": "The Good Doctor",
+      "type": "series",
+      "year": "2017–2024",
+      "runtime": "43 min",
+      "genre": ["Drama"],
+      "released": "2017-09-25T00:00:00.000Z",
+      "writer": ["David Shore"],
+      "cast": ["Freddie Highmore", "Richard Schiff", "Hill Harper"],
+      "imdbRating": "8.0",
+      "poster": "https://images.metahub.space/poster/small/tt6470478/img",
+      "description": "Shaun Murphy, a young surgeon with autism and Savant syndrome, is recruited into the surgical unit of a prestigious hospital.",
+      "status": "Ended",
+      "popularities": {
+        "moviedb": 112.661,
+        "stremio": 3.75536666666667,
+        "trakt": 200,
+        "stremio_lib": 0
+      },
+      "director": [],
+      "awards": "7 wins & 30 nominations total",
+      "background": "https://images.metahub.space/background/medium/tt6470478/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6470478/img",
+      "slug": "series/the-good-doctor-6470478",
+      "trailers": [
+        {
+          "source": "lnY9FWUTY84",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 3.75536666666667,
+      "id": "tt6470478"
+    },
+    {
+      "awards": "7 wins & 25 nominations total",
+      "cast": ["Taylor Kinney", "Christian Stolte", "Joe Minoso"],
+      "description": "Follows both the professional and personal lives of the firefighters, rescue personnel, and paramedics of the Chicago Fire Department at the fictional Firehouse 51 as they risk their lives to save and protect the city of Chicago, ...",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Drama"],
+      "imdbRating": "8.0",
+      "imdb_id": "tt2261391",
+      "name": "Chicago Fire",
+      "popularity": 3.70474333333333,
+      "poster": "https://images.metahub.space/poster/small/tt2261391/img",
+      "released": "2012-10-10T00:00:00.000Z",
+      "runtime": "42 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Michael Brandt", "Derek Haas"],
+      "year": "2012–",
+      "background": "https://images.metahub.space/background/medium/tt2261391/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2261391/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 111.1423,
+        "trakt": 678,
+        "stremio": 3.70474333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/chicago-fire-2261391",
+      "trailers": [
+        {
+          "source": "IIeSDILTE5M",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt2261391"
+    },
+    {
+      "imdb_id": "tt39333617",
+      "name": "Perfect Crown",
+      "popularities": {
+        "trakt": 232,
+        "moviedb": 110.5867,
+        "stremio": 3.68622333333333,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["IU", "Byeon Woo-seok", "Steve Sanghyun Noh"],
+      "description": "In a modern Korea with a constitutional monarchy, a Chaebol heiress and a powerless prince enter a contract marriage, discovering love and courage as they confront social barriers and personal scars.",
+      "genre": ["Comedy", "Drama", "Romance"],
+      "imdbRating": "",
+      "released": "2026-04-03T00:00:00.000Z",
+      "slug": "series/perfect-crown-39333617",
+      "year": "2026–",
+      "poster": "https://images.metahub.space/poster/small/tt39333617/img",
+      "trailers": [
+        {
+          "source": "MOXFNE9x1G4",
+          "type": "Trailer"
+        }
+      ],
+      "runtime": "70 min",
+      "status": "Continuing",
+      "director": [],
+      "writer": [],
+      "background": "https://images.metahub.space/background/medium/tt39333617/img",
+      "logo": "https://images.metahub.space/logo/medium/tt39333617/img",
+      "popularity": 3.68622333333333,
+      "id": "tt39333617"
+    },
+    {
+      "awards": "Nominated for 4 Primetime Emmys. 20 wins & 26 nominations total",
+      "cast": ["Nathan Fillion", "Stana Katic", "Susan Sullivan"],
+      "description": "Successful author Richard Castle teams up with NYPD Detective Kate Beckett to solve complex murder cases.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Crime", "Drama"],
+      "imdbRating": "8.1",
+      "imdb_id": "tt1219024",
+      "name": "Castle",
+      "popularity": 3.68425333333333,
+      "poster": "https://images.metahub.space/poster/small/tt1219024/img",
+      "released": "2009-03-09T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Andrew W. Marlowe"],
+      "year": "2009–2016",
+      "background": "https://images.metahub.space/background/medium/tt1219024/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1219024/img",
+      "popularities": {
+        "SCM": 2,
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 52,
+        "EJD": 0,
+        "moviedb": 110.5276,
+        "trakt": 190,
+        "stremio": 3.68425333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/castle-1219024",
+      "trailers": [
+        {
+          "source": "xjrObBtzGYg",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1219024"
+    },
+    {
+      "imdb_id": "tt4236770",
+      "type": "series",
+      "name": "Yellowstone",
+      "year": "2018–2024",
+      "genre": ["Drama", "Western"],
+      "released": "2018-06-20T00:00:00.000Z",
+      "writer": ["John Linson", "Taylor Sheridan"],
+      "cast": ["Kevin Costner", "Luke Grimes", "Kelly Reilly"],
+      "imdbRating": "8.6",
+      "poster": "https://images.metahub.space/poster/small/tt4236770/img",
+      "description": "A ranching family in Montana faces off against others encroaching on their land.",
+      "slug": "series/yellowstone-4236770",
+      "status": "Ended",
+      "popularities": {
+        "moviedb": 108.985,
+        "stremio": 3.63283333333333,
+        "trakt": 411,
+        "stremio_lib": 0
+      },
+      "director": [],
+      "background": "https://images.metahub.space/background/medium/tt4236770/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4236770/img",
+      "runtime": "51 min",
+      "awards": "Nominated for 1 Primetime Emmy. 11 wins & 52 nominations total",
+      "trailers": [
+        {
+          "source": "suobrMPBLlo",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 3.63283333333333,
+      "id": "tt4236770"
+    },
+    {
+      "imdb_id": "tt6111130",
+      "name": "S.W.A.T.",
+      "type": "series",
+      "year": "2017–2025",
+      "runtime": "44 min",
+      "genre": ["Action", "Adventure", "Crime"],
+      "released": "2017-11-02T00:00:00.000Z",
+      "writer": ["Shawn Ryan", "Aaron Rahsaan Thomas"],
+      "cast": ["Shemar Moore", "Jay Harrington", "David Lim"],
+      "imdbRating": "7.2",
+      "poster": "https://images.metahub.space/poster/small/tt6111130/img",
+      "description": "Follows a Los Angeles Police Department (LAPD) Special Weapons and Tactics (SWAT) team as they battle crime in Los Angeles, California.",
+      "status": "Ended",
+      "popularities": {
+        "moviedb": 108.4813,
+        "stremio": 3.61604333333333,
+        "trakt": 138,
+        "stremio_lib": 0
+      },
+      "director": [],
+      "background": "https://images.metahub.space/background/medium/tt6111130/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6111130/img",
+      "slug": "series/swat-6111130",
+      "awards": "Nominated for 4 Primetime Emmys. 1 win & 16 nominations total",
+      "trailers": [
+        {
+          "source": "Zopy34r5lTY",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 3.61604333333333,
+      "id": "tt6111130"
+    },
+    {
+      "awards": "Won 2 Primetime Emmys. 28 wins & 45 nominations total",
+      "cast": ["David Caruso", "Emily Procter", "Adam Rodriguez"],
+      "description": "CSI spin-off, following an elite group of Crime Scene Investigators (CSIs) from the Miami-Dade Police Department (MDPD), who use advanced forensic science and methods to solve complex crimes in cross-cultural Miami, Florida.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "6.5",
+      "imdb_id": "tt0313043",
+      "name": "CSI: Miami",
+      "popularity": 3.60530333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0313043/img",
+      "released": "2002-09-23T00:00:00.000Z",
+      "runtime": "11S min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Ann Donahue", "Carol Mendelsohn", "Anthony E. Zuiker"],
+      "year": "2002–2012",
+      "background": "https://images.metahub.space/background/medium/tt0313043/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0313043/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 108.1591,
+        "trakt": 4,
+        "stremio": 3.60530333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/csi-miami-0313043",
+      "id": "tt0313043"
+    },
+    {
+      "awards": "Nominated for 9 Primetime Emmys. 18 wins & 98 nominations total",
+      "cast": ["Richard Dean Anderson", "Michael Shanks", "Amanda Tapping"],
+      "description": "Set after the events of the Stargate (1994) movie, the series follows SG-1, one of many secret military teams of soldiers and scientists who travel through a gateway to other planets and fight against dangerous aliens to protect e...",
+      "director": null,
+      "dvdRelease": "2009-11-23T00:00:00.000Z",
+      "genre": ["Action", "Adventure", "Drama"],
+      "imdbRating": "8.4",
+      "imdb_id": "tt0118480",
+      "name": "Stargate SG-1",
+      "popularity": 3.59286333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0118480/img",
+      "released": "1997-07-27T00:00:00.000Z",
+      "runtime": "44 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Jonathan Glassner", "Brad Wright"],
+      "year": "1997–2007",
+      "background": "https://images.metahub.space/background/medium/tt0118480/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0118480/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 107.7859,
+        "trakt": 329,
+        "stremio": 3.59286333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/stargate-sg-1-0118480",
+      "trailers": [
+        {
+          "source": "wSRS7c_UqaM",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0118480"
+    },
+    {
+      "awards": "Won 22 Primetime Emmys. 124 wins & 397 nominations total",
+      "cast": ["Ed O'Neill", "Sofía Vergara", "Julie Bowen"],
+      "description": "Three different, but related, families face trials and tribulations in their own uniquely comedic ways.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Drama", "Romance"],
+      "imdbRating": "8.5",
+      "imdb_id": "tt1442437",
+      "name": "Modern Family",
+      "popularity": 3.59156333333333,
+      "poster": "https://images.metahub.space/poster/small/tt1442437/img",
+      "released": "2009-09-23T00:00:00.000Z",
+      "runtime": "21 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Steven Levitan", "Christopher Lloyd"],
+      "year": "2009–2020",
+      "background": "https://images.metahub.space/background/medium/tt1442437/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1442437/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "SCM": 96,
+        "EXMD": 1,
+        "ALLIANCE": 82.5,
+        "EJD": 0,
+        "moviedb": 107.7469,
+        "trakt": 979,
+        "stremio": 3.59156333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/modern-family-1442437",
+      "trailers": [
+        {
+          "source": "rbpTUPisA78",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1442437"
+    },
+    {
+      "awards": "Nominated for 1 Primetime Emmy. 1 win & 12 nominations total",
+      "cast": ["Andy Cohen", "Kyle Richards", "Teresa Giudice"],
+      "description": "Host Andy Cohen discusses exciting and provocative pop culture events with celebrity guests, reality TV personalities and viewers.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Talk-Show"],
+      "imdbRating": "5.6",
+      "imdb_id": "tt2057880",
+      "name": "Watch What Happens Live with Andy Cohen",
+      "popularity": 3.55342333333333,
+      "poster": "https://images.metahub.space/poster/small/tt2057880/img",
+      "released": "2009-06-16T00:00:00.000Z",
+      "runtime": "30 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": null,
+      "year": "2009–",
+      "popularities": {
+        "EXMD": 0,
+        "EJD": 0,
+        "ALLIANCE": 0,
+        "PXS_TEST": 0,
+        "moviedb": 106.6027,
+        "stremio": 3.55342333333333,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt2057880/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2057880/img",
+      "slug": "series/watch-what-happens-live-with-andy-cohen-2057880",
+      "id": "tt2057880"
+    },
+    {
+      "awards": "5 wins & 14 nominations total",
+      "cast": ["Jason Beghe", "Marina Squerciati", "Patrick John Flueger"],
+      "description": "Follows the lives of the personnel of the fictional 21st District, which houses both uniformed officers and the department's elite Intelligence Unit as they fight every day to keep the city of Chicago, Illinois safe.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "8.1",
+      "imdb_id": "tt2805096",
+      "name": "Chicago P.D.",
+      "popularity": 3.53399,
+      "poster": "https://images.metahub.space/poster/small/tt2805096/img",
+      "released": "2014-01-08T00:00:00.000Z",
+      "runtime": "41 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Michael Brandt", "Derek Haas", "Matt Olmstead"],
+      "year": "2014–",
+      "background": "https://images.metahub.space/background/medium/tt2805096/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 106.0197,
+        "trakt": 639,
+        "stremio": 3.53399,
+        "stremio_lib": 0
+      },
+      "logo": "https://images.metahub.space/logo/medium/tt2805096/img",
+      "slug": "series/chicago-pd-2805096",
+      "trailers": [
+        {
+          "source": "Wji_GTTjPLM",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt2805096"
+    },
+    {
+      "awards": "Won 2 Primetime Emmys. 86 wins & 237 nominations total",
+      "cast": ["Andrew Lincoln", "Norman Reedus", "Melissa McBride"],
+      "description": "Sheriff Deputy Rick Grimes wakes up from a coma to learn the world is in ruins and must lead a group of survivors to stay alive.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Drama", "Horror", "Thriller"],
+      "imdbRating": "8.1",
+      "imdb_id": "tt1520211",
+      "name": "The Walking Dead",
+      "popularity": 3.53242,
+      "poster": "https://images.metahub.space/poster/small/tt1520211/img",
+      "released": "2010-10-31T00:00:00.000Z",
+      "runtime": "46 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Frank Darabont"],
+      "year": "2010–2022",
+      "background": "https://images.metahub.space/background/medium/tt1520211/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1520211/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "SCM": 22.5,
+        "EXMD": 1,
+        "ALLIANCE": 105,
+        "EJD": 0,
+        "moviedb": 105.9726,
+        "trakt": 316,
+        "stremio": 3.53242,
+        "stremio_lib": 0
+      },
+      "slug": "series/the-walking-dead-1520211",
+      "trailers": [
+        {
+          "source": "P5J-2H_DPbw",
+          "type": "Trailer"
+        },
+        {
+          "source": "R1v0uFms68U",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1520211"
+    },
+    {
+      "awards": "39 wins & 67 nominations total",
+      "cast": ["Nina Dobrev", "Paul Wesley", "Ian Somerhalder"],
+      "description": "The lives, loves, dangers and disasters in the town, Mystic Falls, Virginia. Creatures of unspeakable horror lurk beneath this town as a teenage girl is suddenly torn between two vampire brothers.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Drama", "Fantasy", "Horror"],
+      "imdbRating": "7.7",
+      "imdb_id": "tt1405406",
+      "name": "The Vampire Diaries",
+      "popularity": 3.52758666666667,
+      "poster": "https://images.metahub.space/poster/small/tt1405406/img",
+      "released": "2009-09-10T00:00:00.000Z",
+      "runtime": "42 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Julie Plec", "Kevin Williamson"],
+      "year": "2009–2017",
+      "background": "https://images.metahub.space/background/medium/tt1405406/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1405406/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 14,
+        "SCM": 82.5,
+        "EXMD": 4,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 105.8276,
+        "trakt": 248,
+        "stremio": 3.52758666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/the-vampire-diaries-1405406",
+      "trailers": [
+        {
+          "source": "RO3Qp_XdR0w",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1405406"
+    },
+    {
+      "awards": "Nominated for 1 Primetime Emmy. 8 wins & 32 nominations total",
+      "cast": ["Dominic Purcell", "Wentworth Miller", "Amaury Nolasco"],
+      "description": "A structural engineer installs himself in a prison he helped design, in order to save his falsely accused brother from a death sentence by breaking them out from the inside.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "8.3",
+      "imdb_id": "tt0455275",
+      "name": "Prison Break",
+      "popularity": 3.50473666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0455275/img",
+      "released": "2005-08-29T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Paul T. Scheuring"],
+      "year": "2005–2017",
+      "background": "https://images.metahub.space/background/medium/tt0455275/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0455275/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "SCM": 36,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 105.1421,
+        "trakt": 204,
+        "stremio": 3.50473666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/prison-break-0455275",
+      "trailers": [
+        {
+          "source": "AL9zLctDJaU",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0455275"
+    },
+    {
+      "awards": "Nominated for 4 Primetime Emmys. 38 wins & 95 nominations total",
+      "cast": ["Caitríona Balfe", "Sam Heughan", "Sophie Skelton"],
+      "description": "Claire Beauchamp Randall, a nurse in World War II, mysteriously goes back in time to Scotland in 1743. There, she meets a dashing Highland warrior and gets drawn into an epic rebellion.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Adventure", "Drama", "Fantasy"],
+      "imdbRating": "8.3",
+      "imdb_id": "tt3006802",
+      "name": "Outlander",
+      "popularity": 3.48048666666667,
+      "poster": "https://images.metahub.space/poster/small/tt3006802/img",
+      "released": "2014-08-09T00:00:00.000Z",
+      "runtime": "59 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Ronald D. Moore"],
+      "year": "2014–2026",
+      "background": "https://images.metahub.space/background/medium/tt3006802/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 104.4146,
+        "trakt": 813,
+        "stremio": 3.48048666666667,
+        "stremio_lib": 0
+      },
+      "logo": "https://images.metahub.space/logo/medium/tt3006802/img",
+      "slug": "series/outlander-3006802",
+      "trailers": [
+        {
+          "source": "KAS01FFj1fQ",
+          "type": "Trailer"
+        },
+        {
+          "source": "hkizwJUiVjA",
+          "type": "Trailer"
+        },
+        {
+          "source": "9hKRRq1aPO0",
+          "type": "Trailer"
+        },
+        {
+          "source": "YnaqypyJDHs",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt3006802"
+    },
+    {
+      "imdb_id": "tt11127506",
+      "name": "#DUPE#",
+      "popularities": {
+        "trakt": 3,
+        "moviedb": 104.116,
+        "stremio": 3.47053333333333,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Austin Abrams", "Midori Francis", "Dante Brown"],
+      "description": "A whirlwind holiday romance builds as cynical Dash and optimistic Lily trade dares, dreams and desires in the notebook they pass back and forth at locations all across New York City.",
+      "genre": ["Comedy", "Drama", "Romance"],
+      "imdbRating": "",
+      "poster": "https://images.metahub.space/poster/small/tt11127506/img",
+      "released": "2020-11-10T00:00:00.000Z",
+      "slug": "series/dupe-1758589",
+      "year": "2020",
+      "status": "Ended",
+      "director": [],
+      "writer": [],
+      "background": "https://images.metahub.space/background/medium/tt11127506/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11127506/img",
+      "awards": "3 wins & 2 nominations",
+      "runtime": "27 min",
+      "popularity": 3.47053333333333,
+      "id": "tt11127506"
+    },
+    {
+      "awards": "Won 8 Primetime Emmys. 12 wins & 38 nominations total",
+      "cast": ["Johnny Carson", "Ed McMahon", "Doc Severinsen"],
+      "description": "Host Johnny Carson performs comedy routines and chats with various celebrities.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Talk-Show"],
+      "imdbRating": "8.5",
+      "imdb_id": "tt0055708",
+      "name": "The Tonight Show Starring Johnny Carson",
+      "popularity": 3.46272333333333,
+      "poster": "https://images.metahub.space/poster/small/tt0055708/img",
+      "released": "1962-10-01T00:00:00.000Z",
+      "runtime": "105 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": null,
+      "year": "1962–1992",
+      "logo": "https://images.metahub.space/logo/medium/tt0055708/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 103.8817,
+        "stremio": 3.46272333333333,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt0055708/img",
+      "slug": "series/the-tonight-show-starring-johnny-carson-0055708",
+      "trailers": [
+        {
+          "source": "zyl4Vvjc7pI",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0055708"
+    },
+    {
+      "awards": "Nominated for 1 Primetime Emmy. 31 wins & 99 nominations total",
+      "cast": ["Grant Gustin", "Candice Patton", "Danielle Panabaker"],
+      "description": "After being struck by lightning, Barry Allen wakes up from his coma to discover he's been given the power of super speed, becoming the Flash, and fighting crime in Central City.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Adventure", "Drama"],
+      "imdbRating": "7.5",
+      "imdb_id": "tt3107288",
+      "name": "The Flash",
+      "popularity": 3.46038666666667,
+      "poster": "https://images.metahub.space/poster/small/tt3107288/img",
+      "released": "2014-10-07T00:00:00.000Z",
+      "runtime": "42 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Greg Berlanti", "Geoff Johns", "Andrew Kreisberg"],
+      "year": "2014–2023",
+      "background": "https://images.metahub.space/background/medium/tt3107288/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3107288/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 6,
+        "SCM": 310.5,
+        "EXMD": 7.5,
+        "ALLIANCE": 6156,
+        "EJD": 0,
+        "moviedb": 103.8116,
+        "trakt": 110,
+        "stremio": 3.46038666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/the-flash-3107288",
+      "trailers": [
+        {
+          "source": "IgVyroQjZbE",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt3107288"
+    },
+    {
+      "imdb_id": "tt7491982",
+      "name": "FBI",
+      "popularities": {
+        "trakt": 1829,
+        "moviedb": 103.1868,
+        "stremio": 3.43956,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Missy Peregrym", "Zeeko Zaki", "Jeremy Sisto"],
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "7.1",
+      "poster": "https://images.metahub.space/poster/small/tt7491982/img",
+      "released": "2018-09-25T00:00:00.000Z",
+      "slug": "series/fbi-7491982",
+      "writer": ["Dick Wolf", "Craig Turk"],
+      "year": "2018–",
+      "status": "Continuing",
+      "director": [],
+      "description": "Follows the inner workings of the New York Field Office of the FBI, as they fight to keep New York City and the country safe.",
+      "runtime": "42 min",
+      "background": "https://images.metahub.space/background/medium/tt7491982/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7491982/img",
+      "awards": "3 wins & 5 nominations total",
+      "popularity": 3.43956,
+      "id": "tt7491982"
+    },
+    {
+      "imdb_id": "tt26315487",
+      "name": "Bloodhounds",
+      "popularities": {
+        "trakt": 206,
+        "moviedb": 102.8375,
+        "stremio": 3.42791666666667,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Woo Do-Hwan", "Lee Sang-yi", "Tae Won-Seok"],
+      "description": "In order to pay off their debt, three daring youths jump into the money-lending business while confronting the rich and powerful who prey on the weak.",
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "8.1",
+      "released": "2023-06-09T00:00:00.000Z",
+      "slug": "series/bloodhounds-26315487",
+      "year": "2023–",
+      "runtime": "60 min",
+      "status": "Continuing",
+      "poster": "https://images.metahub.space/poster/small/tt26315487/img",
+      "director": [],
+      "writer": ["Jeong Chan"],
+      "trailers": [
+        {
+          "source": "eyiR8pO50JE",
+          "type": "Trailer"
+        }
+      ],
+      "background": "https://images.metahub.space/background/medium/tt26315487/img",
+      "logo": "https://images.metahub.space/logo/medium/tt26315487/img",
+      "popularity": 3.42791666666667,
+      "id": "tt26315487"
+    },
+    {
+      "awards": "Won 20 Primetime Emmys. 74 wins & 208 nominations total",
+      "cast": ["Kiefer Sutherland", "Mary Lynn Rajskub", "Carlos Bernard"],
+      "description": "Counter Terrorism Agent Jack Bauer races against the clock to subvert terrorist plots and save his nation from ultimate disaster.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "8.4",
+      "imdb_id": "tt0285331",
+      "name": "24",
+      "popularity": 3.42403666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0285331/img",
+      "released": "2001-11-06T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Robert Cochran", "Joel Surnow"],
+      "year": "2001–2010",
+      "background": "https://images.metahub.space/background/medium/tt0285331/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0285331/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 102.7211,
+        "trakt": 7,
+        "stremio": 3.42403666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/24-0285331",
+      "trailers": [
+        {
+          "source": "kyWafhzs6zw",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0285331"
+    },
+    {
+      "imdb_id": "tt6226232",
+      "type": "series",
+      "name": "Young Sheldon",
+      "year": "2017–2024",
+      "genre": ["Comedy"],
+      "released": "2017-09-25T00:00:00.000Z",
+      "writer": ["Chuck Lorre", "Steven Molaro"],
+      "cast": ["Iain Armitage", "Zoe Perry", "Lance Barber"],
+      "imdbRating": "7.7",
+      "poster": "https://images.metahub.space/poster/small/tt6226232/img",
+      "description": "Meet a child genius named Sheldon Cooper (already seen as an adult in The Big Bang Theory (2007)) and his family. Some unique challenges face Sheldon, who is socially impaired.",
+      "popularities": {
+        "moviedb": 102.7186,
+        "stremio": 3.42395333333333,
+        "trakt": 264,
+        "stremio_lib": 0
+      },
+      "director": [],
+      "status": "Ended",
+      "runtime": "20 min",
+      "background": "https://images.metahub.space/background/medium/tt6226232/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6226232/img",
+      "slug": "series/young-sheldon-6226232",
+      "awards": "8 wins & 31 nominations total",
+      "trailers": [
+        {
+          "source": "FStMMcj-RiA",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 3.42395333333333,
+      "id": "tt6226232"
+    },
+    {
+      "imdb_id": "tt6834120",
+      "cast": ["Gabriel Porras", "Rosalinda Rodríguez", "Angélica Celaya"],
+      "description": "This inspiring and poignant story follows the footsteps of Jenni Rivera toward her dream of fame. Based on Jenni's autobiographical book \"Unbreakable: My Story, My Way\" (2013) and unpublished testimonials, the series reveals as ne...",
+      "genre": ["Drama", "Musical"],
+      "imdbRating": "7.5",
+      "name": "Jenni Rivera: Mariposa de Barrio",
+      "poster": "https://images.metahub.space/poster/small/tt6834120/img",
+      "released": "2017-06-27T00:00:00.000Z",
+      "runtime": "45 min",
+      "slug": "series/jenni-rivera-mariposa-de-barrio-6834120",
+      "type": "series",
+      "year": "2017–",
+      "popularities": {
+        "moviedb": 102.089,
+        "stremio": 3.40296666666667,
+        "stremio_lib": 0
+      },
+      "status": "Ended",
+      "director": [],
+      "writer": [],
+      "awards": "1 win",
+      "background": "https://images.metahub.space/background/medium/tt6834120/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6834120/img",
+      "popularity": 3.40296666666667,
+      "id": "tt6834120"
+    },
+    {
+      "imdb_id": "tt7235466",
+      "name": "9-1-1",
+      "year": "2018–",
+      "genre": ["Action", "Drama", "Thriller"],
+      "released": "2018-01-03T00:00:00.000Z",
+      "cast": ["Angela Bassett", "Oliver Stark", "Aisha Hinds"],
+      "imdbRating": "7.9",
+      "description": "Explores the personal &amp; professional lives of Los Angeles first responders who are thrust into the most shocking and heart-stopping situations, day after day.",
+      "type": "series",
+      "popularities": {
+        "moviedb": 101.1952,
+        "stremio": 3.37317333333333,
+        "trakt": 708,
+        "stremio_lib": 0
+      },
+      "director": [],
+      "writer": ["Brad Falchuk", "Tim Minear", "Ryan Murphy"],
+      "status": "Continuing",
+      "runtime": "43 min",
+      "poster": "https://images.metahub.space/poster/small/tt7235466/img",
+      "background": "https://images.metahub.space/background/medium/tt7235466/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7235466/img",
+      "slug": "series/9-1-1-7235466",
+      "awards": "24 wins & 42 nominations total",
+      "trailers": [
+        {
+          "source": "_8MHJfUMqPA",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 3.37317333333333,
+      "id": "tt7235466"
+    },
+    {
+      "awards": "Won 21 Primetime Emmys. 127 wins & 312 nominations total",
+      "cast": ["James Gandolfini", "Lorraine Bracco", "Edie Falco"],
+      "description": "New Jersey mob boss Tony Soprano deals with personal and professional issues in his home and business life that affect his mental state, leading him to seek professional psychiatric counseling.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama"],
+      "imdbRating": "9.2",
+      "imdb_id": "tt0141842",
+      "name": "The Sopranos",
+      "popularity": 3.27450666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0141842/img",
+      "released": "1999-01-10T00:00:00.000Z",
+      "runtime": "54 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["David Chase"],
+      "year": "1999–2007",
+      "background": "https://images.metahub.space/background/medium/tt0141842/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0141842/img",
+      "popularities": {
+        "SCM": 1,
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 98.2352,
+        "trakt": 594,
+        "stremio": 3.27450666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/the-sopranos-0141842",
+      "trailers": [
+        {
+          "source": "Q8cBFvpqmH0",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0141842"
+    },
+    {
+      "awards": "Won 8 Primetime Emmys. 64 wins & 185 nominations total",
+      "cast": ["Claire Danes", "Mandy Patinkin", "Damian Lewis"],
+      "description": "A bipolar CIA operative becomes convinced a prisoner of war has been turned by al-Qaeda and is planning to carry out a terrorist attack on American soil.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "8.3",
+      "imdb_id": "tt1796960",
+      "name": "Homeland",
+      "popularity": 3.25066666666667,
+      "poster": "https://images.metahub.space/poster/small/tt1796960/img",
+      "released": "2011-10-02T00:00:00.000Z",
+      "runtime": "53 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Alex Gansa", "Howard Gordon"],
+      "year": "2011–2020",
+      "background": "https://images.metahub.space/background/medium/tt1796960/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1796960/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 1,
+        "SCM": 58.5,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 97.52,
+        "trakt": 197,
+        "stremio": 3.25066666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/homeland-1796960",
+      "trailers": [
+        {
+          "source": "KyFmS3wRPCQ",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1796960"
+    },
+    {
+      "awards": "Won 13 Primetime Emmys. 24 wins & 50 nominations total",
+      "cast": ["Peter Falk", "Mike Lally", "Dianne Travis"],
+      "description": "Los Angeles homicide detective, Lieutenant Columbo, uses his humble ways and ingenuous demeanor to root out even the most well-concealed crimes.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "8.3",
+      "imdb_id": "tt1466074",
+      "name": "Columbo",
+      "popularity": 3.17741,
+      "poster": "https://images.metahub.space/poster/small/tt1466074/img",
+      "released": "1971-09-15T00:00:00.000Z",
+      "runtime": "50S min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Richard Levinson", "William Link"],
+      "year": "1971–1998",
+      "logo": "https://images.metahub.space/logo/medium/tt1466074/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 95.3223,
+        "trakt": 53,
+        "stremio": 3.17741,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt1466074/img",
+      "slug": "series/columbo-1466074",
+      "trailers": [
+        {
+          "source": "8ZOHmz3bfAI",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1466074"
+    },
+    {
+      "imdb_id": "tt33332385",
+      "name": "Widow's Bay",
+      "popularities": {
+        "trakt": 3086,
+        "moviedb": 95.1327,
+        "stremio": 3.17109,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Matthew Rhys", "Kylie McNeill", "Ava Gaudet"],
+      "description": "A skeptical mayor leads the superstitious residents of a cursed New England island.",
+      "genre": ["Comedy", "Drama", "Horror"],
+      "imdbRating": "",
+      "released": "2026-04-29T00:00:00.000Z",
+      "slug": "series/widows-bay-33332385",
+      "writer": ["Katie Dippold"],
+      "year": "2026–",
+      "poster": "https://images.metahub.space/poster/small/tt33332385/img",
+      "trailers": [
+        {
+          "source": "VcpYPxKeGAc",
+          "type": "Trailer"
+        }
+      ],
+      "runtime": "38 min",
+      "status": "Continuing",
+      "director": [],
+      "popularity": 3.17109,
+      "logo": "https://images.metahub.space/logo/medium/tt33332385/img",
+      "background": "https://images.metahub.space/background/medium/tt33332385/img",
+      "id": "tt33332385"
+    },
+    {
+      "awards": "127 wins & 182 nominations total",
+      "cast": ["Klaus J. Behrendt", "Miroslav Nemec", "Udo Wachtveitl"],
+      "description": "An anthology series that follows the work of homicide detectives in Germany, Austria and Switzerland.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama"],
+      "imdbRating": "7.0",
+      "imdb_id": "tt0806910",
+      "name": "Tatort",
+      "popularity": 3.16563666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0806910/img",
+      "released": "1997-10-04T00:00:00.000Z",
+      "runtime": "90 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": null,
+      "year": "1970–",
+      "popularities": {
+        "moviedb": 94.9691,
+        "trakt": 11,
+        "stremio": 3.16563666666667,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt0806910/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0806910/img",
+      "slug": "series/tatort-0806910",
+      "id": "tt0806910"
+    },
+    {
+      "awards": "Won 1 Primetime Emmy. 46 wins & 133 nominations total",
+      "cast": ["Katheryn Winnick", "Gustaf Skarsgård", "Alexander Ludwig"],
+      "description": "Vikings transports us to the brutal and mysterious world of Ragnar Lothbrok, a Viking warrior and farmer who yearns to explore--and raid--the distant shores across the ocean.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Adventure", "Drama"],
+      "imdbRating": "8.5",
+      "imdb_id": "tt2306299",
+      "name": "Vikings",
+      "popularity": 3.14925,
+      "poster": "https://images.metahub.space/poster/small/tt2306299/img",
+      "released": "2013-03-03T00:00:00.000Z",
+      "runtime": "46 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Michael Hirst"],
+      "year": "2013–2020",
+      "background": "https://images.metahub.space/background/medium/tt2306299/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2306299/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "PXS": 1,
+        "SCM": 4,
+        "EXMD": 1,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 94.4775,
+        "trakt": 194,
+        "stremio": 3.14925,
+        "stremio_lib": 0
+      },
+      "slug": "series/vikings-2306299",
+      "trailers": [
+        {
+          "source": "7rcozIVtujw",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt2306299"
+    },
+    {
+      "awards": "Won 10 Primetime Emmys. 118 wins & 418 nominations total",
+      "cast": ["Jorge Garcia", "Josh Holloway", "Yunjin Kim"],
+      "description": "The survivors of a plane crash are forced to work together in order to survive on a seemingly deserted tropical island.",
+      "director": null,
+      "dvdRelease": "2006-02-21T00:00:00.000Z",
+      "genre": ["Adventure", "Drama", "Fantasy"],
+      "imdbRating": "8.3",
+      "imdb_id": "tt0411008",
+      "name": "Lost",
+      "popularity": 3.14674666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0411008/img",
+      "released": "2004-09-22T00:00:00.000Z",
+      "runtime": "44 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["J.J. Abrams", "Jeffrey Lieber", "Damon Lindelof"],
+      "year": "2004–2010",
+      "background": "https://images.metahub.space/background/medium/tt0411008/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0411008/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "SCM": 1,
+        "moviedb": 94.4024,
+        "trakt": 301,
+        "stremio": 3.14674666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/lost-0411008",
+      "trailers": [
+        {
+          "source": "KTu8iDynwNc",
+          "type": "Trailer"
+        },
+        {
+          "source": "72kQIIDBIUU",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0411008"
+    },
+    {
+      "awards": null,
+      "cast": ["Akiji Kobayashi", "Shinji Nakae", "Gorô Naya"],
+      "description": "A grasshopper-like, motorcycle-riding cyborg (joined by another one later in the show) fights the evil organization that transformed him for their evil deeds.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Adventure", "Drama"],
+      "imdbRating": "7.6",
+      "imdb_id": "tt0156214",
+      "name": "Kamen Rider",
+      "poster": "https://images.metahub.space/poster/small/tt0156214/img",
+      "released": "1971-04-03T00:00:00.000Z",
+      "runtime": "25 min",
+      "type": "series",
+      "writer": ["Shotaro Ishinomori"],
+      "year": "1971–1973",
+      "popularities": {
+        "moviedb": 94.0552,
+        "stremio": 3.13517333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/kamen-rider-0156214",
+      "status": "Continuing",
+      "background": "https://images.metahub.space/background/medium/tt0156214/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0156214/img",
+      "trailers": [
+        {
+          "source": "FY4TBfTLPEM",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 3.13517333333333,
+      "id": "tt0156214"
+    },
+    {
+      "awards": "Nominated for 4 Primetime Emmys. 18 wins & 23 nominations total",
+      "cast": ["Alex O'Loughlin", "Scott Caan", "Taylor Wily"],
+      "description": "When former United States Navy officer, Steve McGarrett, returns home to Oahu to find his father's killer, the Governor offers him the chance to run his own special task force: Five-0.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Adventure", "Comedy"],
+      "imdbRating": "7.4",
+      "imdb_id": "tt1600194",
+      "name": "Hawaii Five-0",
+      "popularity": 3.07268666666667,
+      "poster": "https://images.metahub.space/poster/small/tt1600194/img",
+      "released": "2010-09-20T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Peter M. Lenkov", "Alex Kurtzman", "Leonard Freeman"],
+      "year": "2010–2020",
+      "background": "https://images.metahub.space/background/medium/tt1600194/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1600194/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 92.1806,
+        "trakt": 5,
+        "stremio": 3.07268666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/hawaii-five-0-1600194",
+      "trailers": [
+        {
+          "source": "xy30TGdaEAE",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1600194"
+    },
+    {
+      "imdb_id": "tt11188682",
+      "name": "The Cleaning Lady",
+      "popularities": {
+        "trakt": 143,
+        "moviedb": 91.7727,
+        "stremio": 3.05909,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Elodie Yung", "Martha Millan", "Sean Lew"],
+      "description": "A Cambodian-Filipino doctor comes to the U.S. for a medical treatment to save her son but when the system fails she uses her cunning and intelligence to save her son.",
+      "director": ["Michael Offer"],
+      "genre": ["Crime", "Drama", "Thriller"],
+      "imdbRating": "7.0",
+      "poster": "https://images.metahub.space/poster/small/tt11188682/img",
+      "released": "2022-01-03T00:00:00.000Z",
+      "slug": "series/the-cleaning-lady-11188682",
+      "writer": ["Miranda Kwok"],
+      "year": "2022–2025",
+      "status": "Ended",
+      "background": "https://images.metahub.space/background/medium/tt11188682/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11188682/img",
+      "awards": "5 wins & 12 nominations total",
+      "runtime": "43 min",
+      "trailers": [
+        {
+          "source": "DZRRfMHxdAw",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 3.05909,
+      "id": "tt11188682"
+    },
+    {
+      "awards": "Won 6 Primetime Emmys. 48 wins & 186 nominations total",
+      "cast": ["Anjana Vasan", "Cristin Milioti", "Jesse Plemons"],
+      "description": "Featuring stand-alone dramas -- sharp, suspenseful, satirical tales that explore techno-paranoia -- \"Black Mirror\" is a contemporary reworking of \"The Twilight Zone\" with stories that tap into the collective unease about the moder...",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "8.7",
+      "imdb_id": "tt2085059",
+      "name": "Black Mirror",
+      "popularity": 3.02940333333333,
+      "poster": "https://images.metahub.space/poster/small/tt2085059/img",
+      "released": "2011-12-04T00:00:00.000Z",
+      "runtime": "59 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Charlie Brooker"],
+      "year": "2011–",
+      "background": "https://images.metahub.space/background/medium/tt2085059/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2085059/img",
+      "popularities": {
+        "SCM": 7.5,
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 90.8821,
+        "trakt": 191,
+        "stremio": 3.02940333333333,
+        "stremio_lib": 0
+      },
+      "slug": "series/black-mirror-2085059",
+      "trailers": [
+        {
+          "source": "1iqra1ojEvM",
+          "type": "Trailer"
+        },
+        {
+          "source": "di6emt8_ie8",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt2085059"
+    },
+    {
+      "awards": "Won 7 Primetime Emmys. 73 wins & 322 nominations total",
+      "cast": ["Billy Bob Thornton", "Martin Freeman", "Allison Tolman"],
+      "description": "Various chronicles of deception, intrigue, and murder in and around frozen Minnesota. All of these tales mysteriously lead back one way or another to Fargo, North Dakota.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Thriller"],
+      "imdbRating": "8.8",
+      "imdb_id": "tt2802850",
+      "name": "Fargo",
+      "popularity": 3.02303,
+      "poster": "https://images.metahub.space/poster/small/tt2802850/img",
+      "released": "2014-04-15T00:00:00.000Z",
+      "runtime": "52 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Noah Hawley"],
+      "year": "2014–2024",
+      "background": "https://images.metahub.space/background/medium/tt2802850/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "SCM": 48,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 90.6909,
+        "trakt": 181,
+        "stremio": 3.02303,
+        "stremio_lib": 0
+      },
+      "logo": "https://images.metahub.space/logo/medium/tt2802850/img",
+      "slug": "series/fargo-2802850",
+      "trailers": [
+        {
+          "source": "FXIeYKlMA_0",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt2802850"
+    },
+    {
+      "imdb_id": "tt32247928",
+      "name": "A Dream within a Dream",
+      "popularities": {
+        "trakt": 154,
+        "moviedb": 89.8573,
+        "stremio": 2.99524333333333,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Yitong Li", "Yuning Liu", "Xudan Zhu"],
+      "description": "Trapped in a fictional realm, Xiaoyu finds herself forced into the narrative as a persecuted heroine, subject to the cruelty of the male protagonist Nanheng. She resists but is bound by the storyline's predetermined path.",
+      "genre": ["Comedy", "Drama", "Romance"],
+      "imdbRating": "7.8",
+      "released": "2025-06-26T00:00:00.000Z",
+      "slug": "series/a-dream-within-a-dream-32247928",
+      "year": "2025",
+      "runtime": "45 min",
+      "status": "Ended",
+      "poster": "https://images.metahub.space/poster/small/tt32247928/img",
+      "trailers": [
+        {
+          "source": "uo4Q-gcgZj8",
+          "type": "Trailer"
+        }
+      ],
+      "director": [],
+      "writer": [],
+      "background": "https://images.metahub.space/background/medium/tt32247928/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32247928/img",
+      "awards": "14 wins & 8 nominations total",
+      "popularity": 2.99524333333333,
+      "id": "tt32247928"
+    },
+    {
+      "awards": "51 wins & 42 nominations total",
+      "cast": ["Ron Pardo", "Justin Paul Kelly", "Kallan Holley"],
+      "description": "Led by a boy named Ryder, a team of six playful rescue dogs use their individual talents to protect the seaside town of Adventure Bay.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Animation", "Adventure", "Comedy"],
+      "imdbRating": "6.1",
+      "imdb_id": "tt3121722",
+      "name": "PAW Patrol",
+      "popularity": 2.98073333333333,
+      "poster": "https://images.metahub.space/poster/small/tt3121722/img",
+      "released": "2013-11-14T00:00:00.000Z",
+      "runtime": "12 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Keith Chapman", "Scott Kraft"],
+      "year": "2013–",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 89.422,
+        "trakt": 210,
+        "stremio": 2.98073333333333,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt3121722/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3121722/img",
+      "slug": "series/paw-patrol-3121722",
+      "id": "tt3121722"
+    },
+    {
+      "awards": "Won 2 Primetime Emmys. 18 wins & 41 nominations total",
+      "cast": ["Chris Parnell", "Spencer Grammer", "Sarah Chalke"],
+      "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Animation", "Adventure", "Comedy"],
+      "imdbRating": "9.0",
+      "imdb_id": "tt2861424",
+      "name": "Rick and Morty",
+      "popularity": 2.92065,
+      "poster": "https://images.metahub.space/poster/small/tt2861424/img",
+      "released": "2013-12-02T00:00:00.000Z",
+      "runtime": "22 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Dan Harmon", "Justin Roiland"],
+      "year": "2013–",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "SCM": 1,
+        "moviedb": 87.6195,
+        "trakt": 558,
+        "stremio": 2.92065,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt2861424/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2861424/img",
+      "slug": "series/rick-and-morty-2861424",
+      "trailers": [
+        {
+          "source": "WNhH00OIPP0",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt2861424"
+    },
+    {
+      "awards": "7 wins total",
+      "cast": ["Jerry Lawler", "Michael Coulthard", "Paul Levesque"],
+      "description": "The superstars of World Wrestling Entertainment's \"RAW\" brand collide each and every week on WWE Monday Night.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Action", "Sport"],
+      "imdbRating": "7.8",
+      "imdb_id": "tt0185103",
+      "name": "WWE Raw",
+      "popularity": 2.89284,
+      "poster": "https://images.metahub.space/poster/small/tt0185103/img",
+      "released": "1993-01-11T00:00:00.000Z",
+      "runtime": "106 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Vince McMahon", "Dusty Rhodes"],
+      "year": "1993–",
+      "background": "https://images.metahub.space/background/medium/tt0185103/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0185103/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 5611.5,
+        "EJD": 0,
+        "moviedb": 86.7852,
+        "trakt": 199,
+        "stremio": 2.89284,
+        "stremio_lib": 0
+      },
+      "slug": "series/wwe-raw-0185103",
+      "trailers": [
+        {
+          "source": "FVO6mUQMon8",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0185103"
+    },
+    {
+      "awards": "Nominated for 1 Primetime Emmy. 5 wins & 17 nominations total",
+      "cast": ["Donnie Wahlberg", "Bridget Moynahan", "Will Estes"],
+      "description": "Follows the professional and personal lives of the Reagans, a family of New York Cops, who all work in different positions of law enforcement and work together to solve crimes and protect the city from danger.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama", "Mystery"],
+      "imdbRating": "7.7",
+      "imdb_id": "tt1595859",
+      "name": "Blue Bloods",
+      "popularity": 2.89162,
+      "poster": "https://images.metahub.space/poster/small/tt1595859/img",
+      "released": "2010-09-24T00:00:00.000Z",
+      "runtime": "44 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Mitchell Burgess", "Robin Green"],
+      "year": "2010–2024",
+      "background": "https://images.metahub.space/background/medium/tt1595859/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1595859/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "SCM": 1,
+        "moviedb": 86.7486,
+        "trakt": 201,
+        "stremio": 2.89162,
+        "stremio_lib": 0
+      },
+      "slug": "series/blue-bloods-1595859",
+      "trailers": [
+        {
+          "source": "mi6USkjUWv4",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1595859"
+    },
+    {
+      "awards": "Nominated for 53 Primetime Emmys. 66 wins & 317 nominations total",
+      "cast": ["Bob Odenkirk", "Rhea Seehorn", "Jonathan Banks"],
+      "description": "Albuquerque lawyer Jimmy McGill scrapes for clients and respect, but every win drags him closer to shady deals, dangerous players, and the alter ego Saul Goodman.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Crime", "Drama"],
+      "imdbRating": "9.0",
+      "imdb_id": "tt3032476",
+      "name": "Better Call Saul",
+      "popularity": 2.87985666666667,
+      "poster": "https://images.metahub.space/poster/small/tt3032476/img",
+      "released": "2015-02-08T00:00:00.000Z",
+      "runtime": "50 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Vince Gilligan", "Peter Gould"],
+      "year": "2015–2022",
+      "background": "https://images.metahub.space/background/medium/tt3032476/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "SCM": 4,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 86.3957,
+        "trakt": 470,
+        "stremio": 2.87985666666667,
+        "stremio_lib": 0
+      },
+      "logo": "https://images.metahub.space/logo/medium/tt3032476/img",
+      "slug": "series/better-call-saul-3032476",
+      "trailers": [
+        {
+          "source": "HN4oydykJFc",
+          "type": "Trailer"
+        },
+        {
+          "source": "NWbrE9HxucA",
+          "type": "Trailer"
+        },
+        {
+          "source": "l1xIGfVFb-U",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt3032476"
+    },
+    {
+      "awards": null,
+      "cast": ["Vincent Van Patten", "Lynn Gilmartin", "Tony Dunst"],
+      "description": "Poker players from around the world compete for large cash prizes",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Game-Show"],
+      "imdbRating": "7.4",
+      "imdb_id": "tt0363391",
+      "name": "World Poker Tour",
+      "poster": "https://images.metahub.space/poster/small/tt0363391/img",
+      "released": "2003-03-30T00:00:00.000Z",
+      "runtime": "85 min",
+      "type": "series",
+      "writer": ["Steve Lipscomb"],
+      "year": "2003–",
+      "popularity": 2.8632,
+      "popularities": {
+        "moviedb": 85.896,
+        "stremio": 2.8632,
+        "stremio_lib": 0
+      },
+      "status": "Ended",
+      "background": "https://images.metahub.space/background/medium/tt0363391/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0363391/img",
+      "slug": "series/world-poker-tour-0363391",
+      "id": "tt0363391"
+    },
+    {
+      "awards": "Won 16 Primetime Emmys. 105 wins & 217 nominations total",
+      "cast": ["David Duchovny", "Gillian Anderson", "Mitch Pileggi"],
+      "description": "Two F.B.I. Agents, Fox Mulder the believer and Dana Scully the skeptic, investigate the strange and unexplained, while hidden forces work to impede their efforts.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Adventure", "Crime", "Drama"],
+      "imdbRating": "8.6",
+      "imdb_id": "tt0106179",
+      "name": "The X-Files",
+      "popularity": 2.86001,
+      "poster": "https://images.metahub.space/poster/small/tt0106179/img",
+      "released": "1993-09-10T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Chris Carter"],
+      "year": "1993–2018",
+      "background": "https://images.metahub.space/background/medium/tt0106179/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0106179/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 85.8003,
+        "trakt": 317,
+        "stremio": 2.86001,
+        "stremio_lib": 0
+      },
+      "slug": "series/the-x-files-0106179",
+      "trailers": [
+        {
+          "source": "_HTByz4RlqI",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0106179"
+    },
+    {
+      "awards": "5 wins & 20 nominations total",
+      "cast": ["Holly Marie Combs", "Alyssa Milano", "Brian Krause"],
+      "description": "Three sisters discover that they are descendants of a line of good female witches and are destined to fight against the forces of evil.",
+      "director": null,
+      "dvdRelease": "1999-01-19T00:00:00.000Z",
+      "genre": ["Drama", "Fantasy", "Mystery"],
+      "imdbRating": "7.2",
+      "imdb_id": "tt0158552",
+      "name": "Charmed",
+      "popularity": 2.85065666666667,
+      "poster": "https://images.metahub.space/poster/small/tt0158552/img",
+      "released": "1998-10-07T00:00:00.000Z",
+      "runtime": "42 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Constance M. Burge"],
+      "year": "1998–2006",
+      "logo": "https://images.metahub.space/logo/medium/tt0158552/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 85.5197,
+        "trakt": 81,
+        "stremio": 2.85065666666667,
+        "stremio_lib": 0
+      },
+      "background": "https://images.metahub.space/background/medium/tt0158552/img",
+      "slug": "series/charmed-0158552",
+      "id": "tt0158552"
+    },
+    {
+      "imdb_id": "tt7939768",
+      "name": "The Mighty Ducks: Game Changers",
+      "popularities": {
+        "trakt": 3,
+        "moviedb": 85.389,
+        "stremio": 2.8463,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Lauren Graham", "Brady Noon", "Maxwell Simkins"],
+      "description": "After failing to make the cut to join the now powerhouse Mighty Ducks junior hockey team, 12-year-old Evan's mother encourages him to form a new team of underdogs with help from Gordon Bombay, the Ducks' original coach.",
+      "genre": ["Comedy", "Drama", "Sport"],
+      "imdbRating": "7.2",
+      "poster": "https://images.metahub.space/poster/small/tt7939768/img",
+      "released": "2021-03-26T00:00:00.000Z",
+      "slug": "series/the-mighty-ducks-game-changers-7939768",
+      "writer": ["Steven Brill", "Josh Goldsmith", "Cathy Yuspa"],
+      "year": "2021–2022",
+      "status": "Ended",
+      "director": [],
+      "background": "https://images.metahub.space/background/medium/tt7939768/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7939768/img",
+      "awards": "1 win & 3 nominations total",
+      "runtime": "33 min",
+      "trailers": [
+        {
+          "source": "OD3UhmRy4lg",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 2.8463,
+      "id": "tt7939768"
+    },
+    {
+      "imdb_id": "tt31938062",
+      "name": "The Pitt",
+      "popularities": {
+        "trakt": 2236,
+        "moviedb": 83.3658,
+        "stremio": 2.77886,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "imdbRating": "8.9",
+      "cast": ["Noah Wyle", "Patrick Ball", "Katherine LaNasa"],
+      "description": "The daily lives of healthcare professionals in a Pittsburgh hospital as they juggle personal crises, workplace politics, and the emotional toll of treating critically ill patients, revealing the resilience required in their noble ...",
+      "director": null,
+      "genre": ["Drama"],
+      "released": "2025-01-09T00:00:00.000Z",
+      "slug": "series/the-pitt-31938062",
+      "writer": ["R. Scott Gemmill"],
+      "year": "2025–",
+      "poster": "https://images.metahub.space/poster/small/tt31938062/img",
+      "trailers": [
+        {
+          "source": "ufR_08V38sQ",
+          "type": "Trailer"
+        }
+      ],
+      "runtime": "48 min",
+      "status": "Continuing",
+      "background": "https://images.metahub.space/background/medium/tt31938062/img",
+      "logo": "https://images.metahub.space/logo/medium/tt31938062/img",
+      "awards": "Won 5 Primetime Emmys. 40 wins & 50 nominations total",
+      "popularity": 2.77886,
+      "id": "tt31938062"
+    },
+    {
+      "awards": "Won 17 Primetime Emmys. 132 wins & 413 nominations total",
+      "cast": ["Lady Gaga", "Kathy Bates", "Angela Bassett"],
+      "description": "An anthology horror drama series centering on different characters and locations, showcasing different aspects of horror. Created and produced by Ryan Murphy and Brad Falchuk.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Drama", "Horror", "Sci-Fi"],
+      "imdbRating": "7.9",
+      "imdb_id": "tt1844624",
+      "name": "American Horror Story",
+      "popularity": 2.77009666666667,
+      "poster": "https://images.metahub.space/poster/small/tt1844624/img",
+      "released": "2011-10-05T00:00:00.000Z",
+      "runtime": "45 min",
+      "status": "Continuing",
+      "type": "series",
+      "writer": ["Brad Falchuk", "Ryan Murphy", "Halley Feiffer"],
+      "year": "2011–",
+      "background": "https://images.metahub.space/background/medium/tt1844624/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1844624/img",
+      "popularities": {
+        "SCM": 38.5,
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 83.1029,
+        "trakt": 141,
+        "stremio": 2.77009666666667,
+        "stremio_lib": 0
+      },
+      "slug": "series/american-horror-story-1844624",
+      "trailers": [
+        {
+          "source": "nLJR2twdK00",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt1844624"
+    },
+    {
+      "imdb_id": "tt9288030",
+      "popularities": {
+        "trakt": 194,
+        "moviedb": 82.5943,
+        "stremio": 2.75314333333333,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Alan Ritchson", "Maria Sten", "Malcolm Goodwin"],
+      "description": "Itinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child.",
+      "director": null,
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "8.0",
+      "name": "Reacher",
+      "poster": "https://images.metahub.space/poster/small/tt9288030/img",
+      "released": "2022-02-04T00:00:00.000Z",
+      "slug": "series/reacher-9288030",
+      "writer": ["Nick Santora"],
+      "year": "2022–",
+      "status": "Continuing",
+      "background": "https://images.metahub.space/background/medium/tt9288030/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
+      "awards": "3 wins & 13 nominations total",
+      "runtime": "49 min",
+      "trailers": [
+        {
+          "source": "GSycMV-_Csw",
+          "type": "Trailer"
+        }
+      ],
+      "popularity": 2.75314333333333,
+      "id": "tt9288030"
+    },
+    {
+      "awards": "Won 8 Primetime Emmys. 22 wins & 47 nominations total",
+      "cast": ["Tony Shalhoub", "Jason Gray-Stanford", "Ted Levine"],
+      "description": "Adrian Monk is a brilliant former San Francisco detective, who now consults the police as a private consultant while battling with an obsessive-compulsive disorder.",
+      "director": null,
+      "dvdRelease": null,
+      "genre": ["Comedy", "Crime", "Drama"],
+      "imdbRating": "8.1",
+      "imdb_id": "tt0312172",
+      "name": "Monk",
+      "popularity": 2.74364,
+      "poster": "https://images.metahub.space/poster/small/tt0312172/img",
+      "released": "2002-07-12T00:00:00.000Z",
+      "runtime": "44 min",
+      "status": "Ended",
+      "type": "series",
+      "writer": ["Andy Breckman"],
+      "year": "2002–2009",
+      "background": "https://images.metahub.space/background/medium/tt0312172/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0312172/img",
+      "popularities": {
+        "PXS_TEST": 0,
+        "EXMD": 0,
+        "ALLIANCE": 0,
+        "EJD": 0,
+        "moviedb": 82.3092,
+        "trakt": 69,
+        "stremio": 2.74364,
+        "stremio_lib": 0
+      },
+      "slug": "series/monk-0312172",
+      "trailers": [
+        {
+          "source": "HQFrNB4LcrE",
+          "type": "Trailer"
+        }
+      ],
+      "id": "tt0312172"
+    },
+    {
+      "imdb_id": "tt36849871",
+      "name": "Marshals",
+      "popularities": {
+        "trakt": 1918,
+        "moviedb": 82.094,
+        "stremio": 2.73646666666667,
+        "stremio_lib": 0
+      },
+      "type": "series",
+      "cast": ["Luke Grimes", "Logan Marshall-Green", "Arielle Kebbel"],
+      "description": "Ex-Navy SEAL Kayce Dutton leaves the Yellowstone ranch to work with an elite U.S. Marshals team.",
+      "genre": ["Action", "Crime", "Drama"],
+      "imdbRating": "6.0",
+      "released": "2026-03-01T00:00:00.000Z",
+      "slug": "series/marshals-36849871",
+      "writer": ["Spencer Hudnut", "Taylor Sheridan"],
+      "year": "2026–",
+      "runtime": "43 min",
+      "status": "Continuing",
+      "poster": "https://images.metahub.space/poster/small/tt36849871/img",
+      "trailers": [
+        {
+          "source": "FGKuQa6ulEQ",
+          "type": "Trailer"
+        },
+        {
+          "source": "g0BmwQvmZ1E",
+          "type": "Trailer"
+        }
+      ],
+      "director": [],
+      "background": "https://images.metahub.space/background/medium/tt36849871/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36849871/img",
+      "popularity": 2.73646666666667,
+      "id": "tt36849871"
+    }
+  ]
+}

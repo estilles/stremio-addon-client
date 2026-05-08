@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+const { readFileSync } = require('node:fs')
+const querystring = require('node:querystring')
+const nock = require('nock')
 
 var client = require('../')
 
@@ -7,6 +10,11 @@ var errors = require('../lib/errors')
 var tape = require('tape')
 
 var exampleAddonHash = 'QmP8Y9GwHnvj3nFuENKHiNa2oCv1ZUGjTSPr3oqtR5J7gD'
+
+const getJSON = (path) => {
+	const object = JSON.parse(readFileSync(path, 'utf8'))
+	return object
+}
 
 tape('detectFromURL: invalid protocol', function(t) {
 	client.detectFromURL('ftp://cinemeta.strem.io', function(err, res) {
@@ -17,6 +25,18 @@ tape('detectFromURL: invalid protocol', function(t) {
 })
 
 tape('detectFromURL: legacy protocol', function(t) {
+	nock('https://cinemeta.strem.io/')
+		.get(`/stremioget/stremio/v1/q.json?b=${Buffer.from('{"params":[],"method":"meta","id":1,"jsonrpc":"2.0"}').toString('base64')}`)
+		.reply(200, getJSON('./test/mock-data/v1-get-manifest.json'))
+
+	nock('https://cinemeta.strem.io/')
+		.get(`/stremioget/stremio/v1/q.json?b=${Buffer.from('{"params":[null,{"query":{"type":"series"},"limit":100}],"method":"meta.find","id":1,"jsonrpc":"2.0"}').toString('base64')}`)
+		.reply(200, getJSON('./test/mock-data/v1-get-catalog.json'))
+
+	nock('https://cinemeta.strem.io/')
+		.get(`/stremioget/stremio/v1/q.json?b=${Buffer.from('{"params":[null,{"query":{"imdb_id":"tt1190634"}}],"method":"meta.get","id":1,"jsonrpc":"2.0"}').toString('base64')}`)
+		.reply(200, getJSON('./test/mock-data/v1-get-meta.json'))
+
 	// https://cinemeta.strem.io/stremioget/stremio/v1/q.json?b=eyJwYXJhbXMiOltdLCJtZXRob2QiOiJtZXRhIiwiaWQiOjEsImpzb25ycGMiOiIyLjAifQ==
 	client.detectFromURL('https://cinemeta.strem.io/stremioget/stremio/v1', function(err, res) {
 		t.error(err, 'no error from detectFromURL')
@@ -42,6 +62,8 @@ tape('detectFromURL: legacy protocol', function(t) {
 				t.ok(resp.meta, 'has meta')
 
 				t.end()
+
+				nock.cleanAll()
 			})
 		})
 	})
@@ -52,6 +74,10 @@ tape('detectFromURL: http transport: detect and use manifest.json URL', function
 	//var ipfsURL = 'http://localhost:8080/ipfs/'+exampleAddonHash+'/manifest.json'
 	//var ipnsURL = 'https://gateway.ipfs.io/ipns/QmYRaTC2DqsgXaRUJzGFagLy725v1QyYwt66kvpifPosgj/manifest.json'
 	var testURL = 'https://v3-cinemeta.strem.io/manifest.json'
+
+	nock('https://v3-cinemeta.strem.io').get('/manifest.json').reply(200, getJSON('./test/mock-data/v3-get-manifest.json'))
+	nock('https://v3-cinemeta.strem.io').get('/catalog/movie/top.json').reply(200, getJSON('./test/mock-data/v3-get-catalog.json'))
+	nock('https://v3-cinemeta.strem.io').get('/meta/movie/tt16431404.json').reply(200, getJSON('./test/mock-data/v3-get-meta.json'))
 
 	var addon
 	client.detectFromURL(testURL)
@@ -79,19 +105,29 @@ tape('detectFromURL: http transport: detect and use manifest.json URL', function
 		t.error(err, 'no error')
 		t.end()
 	})
+	.finally(function () {
+		nock.cleanAll()
+	})
 })
 
 // Extra args
-tape('extra args: http transport (cinemeta)', function(t) {
+tape('extra args: http transport (cinemeta)', function (t) {
 	// var ipfsURL = 'https://gateway.ipfs.io/ipfs/'+exampleAddonHash+'/manifest.json'
 	//var ipfsURL = 'http://localhost:8080/ipfs/'+exampleAddonHash+'/manifest.json'
 	var testURL = 'https://v3-cinemeta.strem.io/manifest.json'
+
+	const extraArgs = { search: 'the office' }
+
+	nock('https://v3-cinemeta.strem.io').get('/manifest.json').reply(200, getJSON('./test/mock-data/v3-get-manifest.json'))
+	nock('https://v3-cinemeta.strem.io')
+		.get(`/catalog/series/top/${querystring.stringify(extraArgs)}.json`)
+		.reply(200, getJSON('./test/mock-data/v3-get-catalog-extra-args.json'))
 
 	var addon
 	client.detectFromURL(testURL)
 	.then(function(res) {
 		t.ok(res.addon, 'addon is ok')
-		return res.addon.get('catalog', 'series', 'top', { search: 'the office' })
+		return res.addon.get('catalog', 'series', 'top', extraArgs)
 	})
 	.then(function(res) {
 		t.ok(Array.isArray(res.metas), 'metas is there')
@@ -101,6 +137,9 @@ tape('extra args: http transport (cinemeta)', function(t) {
 	.catch(function(err) {
 		t.error(err, 'extra args err')
 		t.end()
+	})
+	.finally(function () {
+		nock.cleanAll()
 	})
 })
 

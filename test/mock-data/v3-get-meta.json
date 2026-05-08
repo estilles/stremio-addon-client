@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "imdb_id": "tt16431404",
+    "name": "Apex",
+    "type": "movie",
+    "cast": ["Charlize Theron", "Taron Egerton", "Eric Bana"],
+    "country": "Canada, Australia, United States, Iceland",
+    "description": "When an adrenaline junkie sets out to conquer a menacing river, she discovers that nature isn't the only thing out for blood.",
+    "director": ["Baltasar Kormákur"],
+    "genre": ["Action", "Thriller"],
+    "imdbRating": "",
+    "released": "2026-04-24T00:00:00.000Z",
+    "slug": "movie/apex-16431404",
+    "year": "2026",
+    "moviedb_id": 1318447,
+    "popularities": {
+      "moviedb": 571.7667,
+      "stremio": 19.05889,
+      "stremio_lib": 0,
+      "trakt": 911
+    },
+    "poster": "https://images.metahub.space/poster/small/tt16431404/img",
+    "writer": ["Jeremy Robbins"],
+    "background": "https://images.metahub.space/background/medium/tt16431404/img",
+    "logo": "https://images.metahub.space/logo/medium/tt16431404/img",
+    "trailers": [
+      {
+        "source": "kgv8jf_8dm0",
+        "type": "Trailer"
+      }
+    ],
+    "runtime": "96 min",
+    "popularity": 19.05889,
+    "id": "tt16431404",
+    "genres": ["Action", "Thriller"],
+    "releaseInfo": "2026",
+    "trailerStreams": [
+      {
+        "title": "Apex",
+        "ytId": "kgv8jf_8dm0"
+      }
+    ],
+    "links": [
+      {
+        "name": "Apex",
+        "category": "share",
+        "url": "https://www.strem.io/s/movie/apex-16431404"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt16431404",
+      "hasScheduledVideos": false
+    }
+  }
+}
