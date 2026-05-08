@@ -26,7 +26,7 @@
     "node-fetch": "^3.3.2",
     "stremio-addon-linter": "^1.7.0",
     "thunky": "^1.1.0",
-    "url": "^0.11.0"
+    "url": "^0.11.4"
   },
   "devDependencies": {
     "tape": "^4.9.0"
